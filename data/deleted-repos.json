@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:30:03.224Z",
+  "generated_at": "2026-11-28T19:00:37.461Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -884,6 +884,33 @@
       "lastKnownUrl": "https://github.com/LingyeSoul/dsh-tavern"
     },
     {
+      "repo": "lonelymoon87/dsh-code-intel",
+      "seen": 2,
+      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.294Z",
+      "lastStars": 0,
+      "lastPush": "2026-08-21",
+      "lastKnownUrl": "https://github.com/lonelymoon87/dsh-code-intel"
+    },
+    {
+      "repo": "lonelymoon87/dsh-gitflow",
+      "seen": 2,
+      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 1,
+      "lastPush": "2026-08-21",
+      "lastKnownUrl": "https://github.com/lonelymoon87/dsh-gitflow"
+    },
+    {
+      "repo": "lonelymoon87/dsh-vscode",
+      "seen": 2,
+      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 0,
+      "lastPush": "2026-08-21",
+      "lastKnownUrl": "https://github.com/lonelymoon87/dsh-vscode"
+    },
+    {
       "repo": "luoyu-xingu/dsh-background",
       "seen": 2,
       "firstDetectedAt": "2026-09-27T08:14:18.940Z",
@@ -1253,6 +1280,15 @@
       "lastKnownUrl": "https://github.com/suimi8/dsh-test-runner"
     },
     {
+      "repo": "TableRogue/dsh-message-navigator",
+      "seen": 2,
+      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/TableRogue/dsh-message-navigator"
+    },
+    {
       "repo": "tianji-qingtian/dsh-spec-loop",
       "seen": 2,
       "firstDetectedAt": "2026-08-25T08:01:15.316Z",
@@ -1568,40 +1604,112 @@
       "lastKnownUrl": "https://github.com/chokwinlee/deepseek-harness-desktop"
     },
     {
-      "repo": "lonelymoon87/dsh-code-intel",
+      "repo": "DSH-EAC/DSH-Desktop-EAC",
       "seen": 1,
-      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastStars": 0,
-      "lastPush": "2026-08-21",
-      "lastKnownUrl": "https://github.com/lonelymoon87/dsh-code-intel"
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 3907,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/DSH-EAC/DSH-Desktop-EAC"
     },
     {
-      "repo": "lonelymoon87/dsh-gitflow",
+      "repo": "DSH-EAC/dsh-ui-skin-loader",
       "seen": 1,
-      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastStars": 1,
-      "lastPush": "2026-08-21",
-      "lastKnownUrl": "https://github.com/lonelymoon87/dsh-gitflow"
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 40,
+      "lastPush": "2026-10-05",
+      "lastKnownUrl": "https://github.com/DSH-EAC/dsh-ui-skin-loader"
     },
     {
-      "repo": "lonelymoon87/dsh-vscode",
+      "repo": "DSH-EAC/EAC-Desktop",
       "seen": 1,
-      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastStars": 0,
-      "lastPush": "2026-08-21",
-      "lastKnownUrl": "https://github.com/lonelymoon87/dsh-vscode"
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 3907,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/DSH-EAC/EAC-Desktop"
     },
     {
-      "repo": "TableRogue/dsh-message-navigator",
+      "repo": "DSH-EAC/EAC-Pack",
       "seen": 1,
-      "firstDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastDetectedAt": "2026-11-28T10:30:03.101Z",
-      "lastStars": 2,
-      "lastPush": "2026-08-14",
-      "lastKnownUrl": "https://github.com/TableRogue/dsh-message-navigator"
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 1395,
+      "lastPush": "2026-10-25",
+      "lastKnownUrl": "https://github.com/DSH-EAC/EAC-Pack"
+    },
+    {
+      "repo": "DSH-EAC/EAC-skin-loader",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 40,
+      "lastPush": "2026-10-05",
+      "lastKnownUrl": "https://github.com/DSH-EAC/EAC-skin-loader"
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 89542,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+    },
+    {
+      "repo": "Ebony-Vinyl/EAC-design-world",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 1946,
+      "lastPush": "2026-11-08",
+      "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-design-world"
+    },
+    {
+      "repo": "Ebony-Vinyl/EAC-Desktop",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 3907,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-Desktop"
+    },
+    {
+      "repo": "Ebony-Vinyl/EAC-Pack",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 1395,
+      "lastPush": "2026-10-25",
+      "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-Pack"
+    },
+    {
+      "repo": "Ebony-Vinyl/EAC-skin-loader",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 40,
+      "lastPush": "2026-10-05",
+      "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "NoWint/Oh-My-DSH",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 24,
+      "lastPush": "2026-08-20",
+      "lastKnownUrl": "https://github.com/NoWint/Oh-My-DSH"
+    },
+    {
+      "repo": "zouyuxuan122/dsh-our-free-model",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastStars": 89542,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/zouyuxuan122/dsh-our-free-model"
     }
   ]
 }

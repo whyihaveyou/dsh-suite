@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:00:37.461Z",
+  "generated_at": "2026-11-29T00:41:44.420Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1010,6 +1010,15 @@
       "lastKnownUrl": "https://github.com/Nicholas023/vision-exp-tile"
     },
     {
+      "repo": "NoWint/Oh-My-DSH",
+      "seen": 2,
+      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
+      "lastDetectedAt": "2026-11-29T00:41:44.410Z",
+      "lastStars": 24,
+      "lastPush": "2026-08-20",
+      "lastKnownUrl": "https://github.com/NoWint/Oh-My-DSH"
+    },
+    {
       "repo": "ohtokaah-sys/dsh-plugins",
       "seen": 2,
       "firstDetectedAt": "2026-08-14T19:22:19.301Z",
@@ -1692,15 +1701,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "NoWint/Oh-My-DSH",
-      "seen": 1,
-      "firstDetectedAt": "2026-11-28T19:00:37.295Z",
-      "lastDetectedAt": "2026-11-28T19:00:37.295Z",
-      "lastStars": 24,
-      "lastPush": "2026-08-20",
-      "lastKnownUrl": "https://github.com/NoWint/Oh-My-DSH"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

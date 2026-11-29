@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:41:44.420Z",
+  "generated_at": "2026-11-29T08:50:11.541Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1602,6 +1602,15 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
+    },
+    {
+      "repo": "BotHarness/DeepSeekBot",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-29T08:50:11.526Z",
+      "lastDetectedAt": "2026-11-29T08:50:11.526Z",
+      "lastStars": 1109,
+      "lastPush": "2026-11-29",
+      "lastKnownUrl": "https://github.com/BotHarness/DeepSeekBot"
     },
     {
       "repo": "chokwinlee/deepseek-harness-desktop",

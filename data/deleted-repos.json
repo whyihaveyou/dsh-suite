@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:54:07.546Z",
+  "generated_at": "2026-11-30T08:41:21.969Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1710,6 +1710,24 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "yanglongyun/dsh-ramify",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-30T08:41:21.952Z",
+      "lastDetectedAt": "2026-11-30T08:41:21.952Z",
+      "lastStars": 21,
+      "lastPush": "2026-10-01",
+      "lastKnownUrl": "https://github.com/yanglongyun/dsh-ramify"
+    },
+    {
+      "repo": "yanglongyun/ramify-dsh",
+      "seen": 1,
+      "firstDetectedAt": "2026-11-30T08:41:21.952Z",
+      "lastDetectedAt": "2026-11-30T08:41:21.952Z",
+      "lastStars": 21,
+      "lastPush": "2026-10-01",
+      "lastKnownUrl": "https://github.com/yanglongyun/ramify-dsh"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

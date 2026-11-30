@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T08:41:22.094Z",
+ "ts": "2026-11-30T22:38:18.530Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -738,6 +738,7 @@
   "dsh-cliworker-now",
   "dsh-cloak-browser",
   "dsh-closerai",
+  "dsh-closure-pet",
   "dsh-cloudflare-browser-run",
   "dsh-cluster",
   "dsh-cmd-starter",
@@ -1361,6 +1362,7 @@
   "dsh-layered-memory",
   "dsh-layout-tools",
   "dsh-lazy-tools",
+  "dsh-leader-agent",
   "dsh-learn-everything",
   "dsh-learning-mode",
   "dsh-legal-dashboard",
@@ -2407,6 +2409,7 @@
   "dsh-survey",
   "dsh-survival",
   "dsh-sw-and-cad",
+  "dsh-sweeper",
   "dsh-switch",
   "dsh-synapse",
   "dsh-sysmon",
@@ -3119,6 +3122,7 @@
   "locallens",
   "logicprobe",
   "long-draft-input",
+  "long-horizon-runtime",
   "loongsuite-pilot",
   "loopx",
   "loopx-loopx-project",

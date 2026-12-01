@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T22:38:18.530Z",
+ "ts": "2026-12-01T11:54:12.752Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1673,6 +1673,7 @@
   "dsh-openbiliclaw",
   "dsh-openclaw-acp",
   "dsh-opencode-bridge",
+  "dsh-opencode-free-models",
   "dsh-opencode-go",
   "dsh-opencode-go-box",
   "dsh-opencode-go-quota",
@@ -3017,6 +3018,7 @@
   "glm-5-3-flash-j-space-capability-realization-report",
   "glm4v-vision-mcp",
   "goalfydata",
+  "godbot",
   "godot-bridge",
   "gongwen-skill",
   "google-trends-for-agent",
@@ -3532,6 +3534,7 @@
   "whaleisle",
   "whalekit",
   "widget-dock",
+  "wisle",
   "workbuddy-to-dsh",
   "workbuddyskillgroups4dsh",
   "workdsh",

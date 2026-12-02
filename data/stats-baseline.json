@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T11:54:12.752Z",
+ "ts": "2026-12-02T10:56:15.430Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -471,6 +471,7 @@
   "dsh-ajw",
   "dsh-all-search",
   "dsh-all-warmup",
+  "dsh-amazon-image-studio",
   "dsh-anchored-flash",
   "dsh-anchored-monitor",
   "dsh-anchored-standard",
@@ -1923,6 +1924,7 @@
   "dsh-plugin-session-import",
   "dsh-plugin-shiori-role",
   "dsh-plugin-shop",
+  "dsh-plugin-shop-accounts",
   "dsh-plugin-skills",
   "dsh-plugin-sleep",
   "dsh-plugin-smooth-stream",
@@ -2865,6 +2867,7 @@
   "dsh-workbench",
   "dsh-workbench-dpf555",
   "dsh-workbench-lee259",
+  "dsh-workbench-wm-1688",
   "dsh-workbuddy",
   "dsh-workbuddy-bridge",
   "dsh-workbuddy-connect",
@@ -3131,6 +3134,7 @@
   "loushang",
   "luau-docs-oracle",
   "lujo-mcp",
+  "lumericalfdtd-skill",
   "lunheng-article-pipeline-dsh",
   "lx-music-for-dsh",
   "maid-atelier-ui-bundle",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:56:15.317Z",
+  "generated_at": "2026-12-03T13:28:36.185Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -585,6 +585,15 @@
       "lastStars": 0,
       "lastPush": "2026-08-17",
       "lastKnownUrl": "https://github.com/haiyoucuv/dsh-model-provider-label"
+    },
+    {
+      "repo": "Han-Yao94/dsh-filelens",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-02T10:56:15.306Z",
+      "lastDetectedAt": "2026-12-03T13:28:36.166Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-17",
+      "lastKnownUrl": "https://github.com/Han-Yao94/dsh-filelens"
     },
     {
       "repo": "hawkongz/doubao-vision-dsh",
@@ -1631,6 +1640,15 @@
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
     },
     {
+      "repo": "BillionSeniors/dsh-project-file-explorer",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-03T13:28:36.165Z",
+      "lastDetectedAt": "2026-12-03T13:28:36.165Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-15",
+      "lastKnownUrl": "https://github.com/BillionSeniors/dsh-project-file-explorer"
+    },
+    {
       "repo": "chokwinlee/deepseek-harness-desktop",
       "seen": 1,
       "firstDetectedAt": "2026-08-17T01:57:16.596Z",
@@ -1728,15 +1746,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "Han-Yao94/dsh-filelens",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-02T10:56:15.306Z",
-      "lastDetectedAt": "2026-12-02T10:56:15.306Z",
-      "lastStars": 2,
-      "lastPush": "2026-08-17",
-      "lastKnownUrl": "https://github.com/Han-Yao94/dsh-filelens"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

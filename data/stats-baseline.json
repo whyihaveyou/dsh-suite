@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T10:56:15.430Z",
+ "ts": "2026-12-03T13:28:36.309Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -67,6 +67,7 @@
   "anysearch-dsh",
   "api-cost-meter",
   "api-relay-audit",
+  "apk-reverse-skill",
   "app",
   "archify",
   "argo",
@@ -2988,6 +2989,7 @@
   "fdtd-mcp",
   "ff-toolkit",
   "filens",
+  "filens-orca-zhang",
   "final-cut-win",
   "flameox",
   "flashcoder",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T13:28:36.309Z",
+ "ts": "2026-12-04T08:40:11.476Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1548,6 +1548,7 @@
   "dsh-mobile-saya-ch",
   "dsh-mobile-simonmedy",
   "dsh-mobile-thanksgiver233",
+  "dsh-model",
   "dsh-model-config-sync",
   "dsh-model-context-catalog",
   "dsh-model-failover",
@@ -2007,6 +2008,7 @@
   "dsh-plugins-yihong89",
   "dsh-plugs",
   "dsh-pocket",
+  "dsh-pojia",
   "dsh-policy-drift-proof",
   "dsh-polling",
   "dsh-polyglot",
@@ -3462,6 +3464,7 @@
   "task-passport",
   "taskbelay",
   "tavernweave",
+  "teamlead",
   "telegram",
   "tencentcloud-agentobs-sdk-dsh",
   "tencentmeeting-cli",

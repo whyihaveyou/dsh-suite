@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:28:36.185Z",
+  "generated_at": "2026-12-04T08:40:11.358Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -144,6 +144,15 @@
       "lastStars": 1,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/bibibala/dsh-git-guard"
+    },
+    {
+      "repo": "BillionSeniors/dsh-project-file-explorer",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-03T13:28:36.165Z",
+      "lastDetectedAt": "2026-12-04T08:40:11.347Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-15",
+      "lastKnownUrl": "https://github.com/BillionSeniors/dsh-project-file-explorer"
     },
     {
       "repo": "bitterSmilezzz/dsh-mac-desktop",
@@ -1638,15 +1647,6 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
-    },
-    {
-      "repo": "BillionSeniors/dsh-project-file-explorer",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-03T13:28:36.165Z",
-      "lastDetectedAt": "2026-12-03T13:28:36.165Z",
-      "lastStars": 2,
-      "lastPush": "2026-08-15",
-      "lastKnownUrl": "https://github.com/BillionSeniors/dsh-project-file-explorer"
     },
     {
       "repo": "chokwinlee/deepseek-harness-desktop",

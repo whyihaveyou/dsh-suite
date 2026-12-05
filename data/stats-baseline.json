@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T09:07:16.169Z",
+ "ts": "2026-12-05T18:01:50.553Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1409,6 +1409,7 @@
   "dsh-locus-bridge",
   "dsh-logcat",
   "dsh-logger-panel",
+  "dsh-login",
   "dsh-longbridge",
   "dsh-loop",
   "dsh-loop-dock",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T01:00:48.094Z",
+ "ts": "2026-12-05T09:07:16.169Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1324,6 +1324,7 @@
   "dsh-kingdom",
   "dsh-kiro",
   "dsh-kline",
+  "dsh-kline-ftshare-lab",
   "dsh-knit",
   "dsh-knowledge",
   "dsh-knowledge-graph",
@@ -1424,6 +1425,7 @@
   "dsh-maid-whale-webui",
   "dsh-market",
   "dsh-market-2bingling",
+  "dsh-market-pro",
   "dsh-marketplace",
   "dsh-marktext",
   "dsh-material-you",
@@ -1568,6 +1570,7 @@
   "dsh-moe-lite",
   "dsh-money-view",
   "dsh-monitor",
+  "dsh-moren-unlimited",
   "dsh-motion",
   "dsh-motion-ui",
   "dsh-movein",

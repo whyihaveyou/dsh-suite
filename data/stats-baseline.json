@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T07:35:21.474Z",
+ "ts": "2026-12-06T17:11:42.976Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -3118,6 +3118,7 @@
   "krouter",
   "lantaiagent",
   "laoa-dshgf",
+  "laowang-pojia",
   "lark-agent-bridge",
   "last30days-skill",
   "last30days-skill-cn",
@@ -3440,6 +3441,7 @@
   "skills-management",
   "skills-upstash",
   "slcatwujian-dsh-vision-plugin",
+  "sleepy-character-lab",
   "smart-dsh",
   "smartmoney-cub",
   "smokinggun",

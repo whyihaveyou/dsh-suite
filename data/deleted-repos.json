@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:11:42.852Z",
+  "generated_at": "2026-12-06T23:25:07.957Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1127,6 +1127,15 @@
       "lastKnownUrl": "https://github.com/rabbitknight/dsh-tui"
     },
     {
+      "repo": "Rainronin/dsh-balance-monitor",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-06T17:11:42.835Z",
+      "lastDetectedAt": "2026-12-06T23:25:07.939Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-31",
+      "lastKnownUrl": "https://github.com/Rainronin/dsh-balance-monitor"
+    },
+    {
       "repo": "RealAlexandreAI/dsh-all-search",
       "seen": 2,
       "firstDetectedAt": "2026-10-01T05:58:33.383Z",
@@ -1746,15 +1755,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "Rainronin/dsh-balance-monitor",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-06T17:11:42.835Z",
-      "lastDetectedAt": "2026-12-06T17:11:42.835Z",
-      "lastStars": 2,
-      "lastPush": "2026-08-31",
-      "lastKnownUrl": "https://github.com/Rainronin/dsh-balance-monitor"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

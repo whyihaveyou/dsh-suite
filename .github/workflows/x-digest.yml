@@ -15,6 +15,7 @@ concurrency:
 
 jobs:
   digest:
+    if: false  # Disabled per owner request - stops automatic X posting
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:14:18.795Z",
+  "generated_at": "2026-12-07T21:56:41.767Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -911,6 +911,15 @@
       "lastKnownUrl": "https://github.com/LingyeSoul/dsh-tavern"
     },
     {
+      "repo": "liuyun847/dsh-client-ui-peak-valley",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-07T08:14:18.777Z",
+      "lastDetectedAt": "2026-12-07T21:56:41.755Z",
+      "lastStars": 1,
+      "lastPush": "2026-10-18",
+      "lastKnownUrl": "https://github.com/liuyun847/dsh-client-ui-peak-valley"
+    },
+    {
       "repo": "lonelymoon87/dsh-code-intel",
       "seen": 2,
       "firstDetectedAt": "2026-11-28T10:30:03.101Z",
@@ -1757,13 +1766,13 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "liuyun847/dsh-client-ui-peak-valley",
+      "repo": "hxs996-beep/deepAct",
       "seen": 1,
-      "firstDetectedAt": "2026-12-07T08:14:18.777Z",
-      "lastDetectedAt": "2026-12-07T08:14:18.777Z",
-      "lastStars": 1,
-      "lastPush": "2026-10-18",
-      "lastKnownUrl": "https://github.com/liuyun847/dsh-client-ui-peak-valley"
+      "firstDetectedAt": "2026-12-07T21:56:41.755Z",
+      "lastDetectedAt": "2026-12-07T21:56:41.755Z",
+      "lastStars": 9,
+      "lastPush": "2026-10-19",
+      "lastKnownUrl": "https://github.com/hxs996-beep/deepAct"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

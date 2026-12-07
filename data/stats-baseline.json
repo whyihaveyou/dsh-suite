@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T23:25:08.084Z",
+ "ts": "2026-12-07T08:14:18.921Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -16,6 +16,7 @@
   "agent-crop",
   "agent-extensions",
   "agent-fix",
+  "agent-graph",
   "agent-guard",
   "agent-guild",
   "agent-handoff-skill",
@@ -3400,6 +3401,7 @@
   "ruic-dsh-purge",
   "runtime36",
   "safe-find-dsh-plugins",
+  "sage-med-harness",
   "sage-mem",
   "sai",
   "sai-dsh-plugins",

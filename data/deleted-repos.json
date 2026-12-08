@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:56:41.767Z",
+  "generated_at": "2026-12-08T07:45:22.863Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -702,6 +702,15 @@
       "lastStars": 20412,
       "lastPush": "2026-11-07",
       "lastKnownUrl": "https://github.com/HunYiSage/dsh-purge"
+    },
+    {
+      "repo": "hxs996-beep/deepAct",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-07T21:56:41.755Z",
+      "lastDetectedAt": "2026-12-08T07:45:22.615Z",
+      "lastStars": 9,
+      "lastPush": "2026-10-19",
+      "lastKnownUrl": "https://github.com/hxs996-beep/deepAct"
     },
     {
       "repo": "hyls9527/dsh-plugins",
@@ -1764,15 +1773,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "hxs996-beep/deepAct",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-07T21:56:41.755Z",
-      "lastDetectedAt": "2026-12-07T21:56:41.755Z",
-      "lastStars": 9,
-      "lastPush": "2026-10-19",
-      "lastKnownUrl": "https://github.com/hxs996-beep/deepAct"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:45:22.863Z",
+  "generated_at": "2026-12-08T20:30:17.899Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1773,6 +1773,24 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "Meredith2328/dsh-sidebar-mode",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-08T20:30:17.886Z",
+      "lastDetectedAt": "2026-12-08T20:30:17.886Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-15",
+      "lastKnownUrl": "https://github.com/Meredith2328/dsh-sidebar-mode"
+    },
+    {
+      "repo": "Meredith2328/dsh-sticky-note",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-08T20:30:17.886Z",
+      "lastDetectedAt": "2026-12-08T20:30:17.886Z",
+      "lastStars": 48,
+      "lastPush": "2026-12-07",
+      "lastKnownUrl": "https://github.com/Meredith2328/dsh-sticky-note"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

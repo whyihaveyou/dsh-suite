@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T05:48:25.689Z",
+ "ts": "2026-12-09T21:01:30.900Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -517,6 +517,7 @@
   "dsh-archived-sessions-zephyr-vibe",
   "dsh-arena",
   "dsh-ark-quota",
+  "dsh-arknights-theme",
   "dsh-armory",
   "dsh-article-publish",
   "dsh-artifact",
@@ -919,6 +920,7 @@
   "dsh-delegate",
   "dsh-delete-chat",
   "dsh-delete-session",
+  "dsh-delete-session-dddmuc",
   "dsh-deliberation-presets",
   "dsh-design-mode",
   "dsh-design-qa",
@@ -2096,6 +2098,7 @@
   "dsh-purge-zxeb",
   "dsh-push",
   "dsh-qa",
+  "dsh-qdrant",
   "dsh-qoder-connect",
   "dsh-qq-bot",
   "dsh-qq-bridge",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:48:25.596Z",
+  "generated_at": "2026-12-09T21:01:30.775Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1791,6 +1791,24 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "Francis-Xavier-code/dsh-balance-plugin",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-09T21:01:30.759Z",
+      "lastDetectedAt": "2026-12-09T21:01:30.759Z",
+      "lastStars": 65,
+      "lastPush": "2026-09-08",
+      "lastKnownUrl": "https://github.com/Francis-Xavier-code/dsh-balance-plugin"
+    },
+    {
+      "repo": "yxxbc/dsh-balance-plugin",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-09T21:01:30.760Z",
+      "lastDetectedAt": "2026-12-09T21:01:30.760Z",
+      "lastStars": 65,
+      "lastPush": "2026-09-08",
+      "lastKnownUrl": "https://github.com/yxxbc/dsh-balance-plugin"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

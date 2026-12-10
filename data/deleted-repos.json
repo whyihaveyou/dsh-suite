@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:01:30.775Z",
+  "generated_at": "2026-12-10T09:40:37.733Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -549,6 +549,15 @@
       "lastStars": 6,
       "lastPush": "2026-08-26",
       "lastKnownUrl": "https://github.com/ForgeaX-Games/forgeax-dsh-game-plugin"
+    },
+    {
+      "repo": "Francis-Xavier-code/dsh-balance-plugin",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-09T21:01:30.759Z",
+      "lastDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastStars": 65,
+      "lastPush": "2026-09-08",
+      "lastKnownUrl": "https://github.com/Francis-Xavier-code/dsh-balance-plugin"
     },
     {
       "repo": "Fro2en12/dsh-download-progress",
@@ -1613,6 +1622,15 @@
       "lastKnownUrl": "https://github.com/yun520-1/deepseek-heartflow"
     },
     {
+      "repo": "yxxbc/dsh-balance-plugin",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-09T21:01:30.760Z",
+      "lastDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastStars": 65,
+      "lastPush": "2026-09-08",
+      "lastKnownUrl": "https://github.com/yxxbc/dsh-balance-plugin"
+    },
+    {
       "repo": "zcx369658780/governed-workflow-for-dsh",
       "seen": 2,
       "firstDetectedAt": "2026-09-21T23:21:13.736Z",
@@ -1793,22 +1811,22 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "Francis-Xavier-code/dsh-balance-plugin",
+      "repo": "JimLiu/open-artifact",
       "seen": 1,
-      "firstDetectedAt": "2026-12-09T21:01:30.759Z",
-      "lastDetectedAt": "2026-12-09T21:01:30.759Z",
-      "lastStars": 65,
-      "lastPush": "2026-09-08",
-      "lastKnownUrl": "https://github.com/Francis-Xavier-code/dsh-balance-plugin"
+      "firstDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastStars": 1494,
+      "lastPush": "2026-12-09",
+      "lastKnownUrl": "https://github.com/JimLiu/open-artifact"
     },
     {
-      "repo": "yxxbc/dsh-balance-plugin",
+      "repo": "openartifactsai/open-artifacts",
       "seen": 1,
-      "firstDetectedAt": "2026-12-09T21:01:30.760Z",
-      "lastDetectedAt": "2026-12-09T21:01:30.760Z",
-      "lastStars": 65,
-      "lastPush": "2026-09-08",
-      "lastKnownUrl": "https://github.com/yxxbc/dsh-balance-plugin"
+      "firstDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastStars": 1494,
+      "lastPush": "2026-12-09",
+      "lastKnownUrl": "https://github.com/openartifactsai/open-artifacts"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

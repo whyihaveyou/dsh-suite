@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:30:36.029Z",
+  "generated_at": "2026-12-11T20:56:07.282Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1244,6 +1244,15 @@
       "lastKnownUrl": "https://github.com/RevolutionLA/dsh-dream-skin"
     },
     {
+      "repo": "rogersgalih80/plugin-boutique-carbon-electra",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-11T03:30:36.012Z",
+      "lastDetectedAt": "2026-12-11T20:56:07.269Z",
+      "lastStars": 6,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/rogersgalih80/plugin-boutique-carbon-electra"
+    },
+    {
       "repo": "Roy-oss1/dsh-lark",
       "seen": 2,
       "firstDetectedAt": "2026-08-14T19:22:19.301Z",
@@ -1829,13 +1838,13 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "rogersgalih80/plugin-boutique-carbon-electra",
+      "repo": "XiLuovo/dsh-session-timeline",
       "seen": 1,
-      "firstDetectedAt": "2026-12-11T03:30:36.012Z",
-      "lastDetectedAt": "2026-12-11T03:30:36.012Z",
-      "lastStars": 6,
-      "lastPush": "2026-11-28",
-      "lastKnownUrl": "https://github.com/rogersgalih80/plugin-boutique-carbon-electra"
+      "firstDetectedAt": "2026-12-11T20:56:07.268Z",
+      "lastDetectedAt": "2026-12-11T20:56:07.269Z",
+      "lastStars": 4,
+      "lastPush": "2026-08-24",
+      "lastKnownUrl": "https://github.com/XiLuovo/dsh-session-timeline"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

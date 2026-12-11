@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:40:37.733Z",
+  "generated_at": "2026-12-11T03:30:36.029Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -821,6 +821,15 @@
       "lastKnownUrl": "https://github.com/JimLiu/baoyu-design"
     },
     {
+      "repo": "JimLiu/open-artifact",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastDetectedAt": "2026-12-11T03:30:36.012Z",
+      "lastStars": 1494,
+      "lastPush": "2026-12-09",
+      "lastKnownUrl": "https://github.com/JimLiu/open-artifact"
+    },
+    {
       "repo": "JimLiu/open-artifacts",
       "seen": 2,
       "firstDetectedAt": "2026-11-14T17:10:26.195Z",
@@ -1116,6 +1125,15 @@
       "lastStars": 2,
       "lastPush": "2026-08-15",
       "lastKnownUrl": "https://github.com/OoWJZZoO/dsh-read-image"
+    },
+    {
+      "repo": "openartifactsai/open-artifacts",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-10T09:40:37.616Z",
+      "lastDetectedAt": "2026-12-11T03:30:36.012Z",
+      "lastStars": 1494,
+      "lastPush": "2026-12-09",
+      "lastKnownUrl": "https://github.com/openartifactsai/open-artifacts"
     },
     {
       "repo": "openma-ai/deepseek-harness-typescript-sdk",
@@ -1811,22 +1829,13 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "JimLiu/open-artifact",
+      "repo": "rogersgalih80/plugin-boutique-carbon-electra",
       "seen": 1,
-      "firstDetectedAt": "2026-12-10T09:40:37.616Z",
-      "lastDetectedAt": "2026-12-10T09:40:37.616Z",
-      "lastStars": 1494,
-      "lastPush": "2026-12-09",
-      "lastKnownUrl": "https://github.com/JimLiu/open-artifact"
-    },
-    {
-      "repo": "openartifactsai/open-artifacts",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-10T09:40:37.616Z",
-      "lastDetectedAt": "2026-12-10T09:40:37.616Z",
-      "lastStars": 1494,
-      "lastPush": "2026-12-09",
-      "lastKnownUrl": "https://github.com/openartifactsai/open-artifacts"
+      "firstDetectedAt": "2026-12-11T03:30:36.012Z",
+      "lastDetectedAt": "2026-12-11T03:30:36.012Z",
+      "lastStars": 6,
+      "lastPush": "2026-11-28",
+      "lastKnownUrl": "https://github.com/rogersgalih80/plugin-boutique-carbon-electra"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

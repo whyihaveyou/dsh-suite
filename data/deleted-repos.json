@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:56:07.282Z",
+  "generated_at": "2026-12-12T11:08:24.081Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1568,6 +1568,15 @@
       "lastKnownUrl": "https://github.com/WTStarMark/QAQ"
     },
     {
+      "repo": "XiLuovo/dsh-session-timeline",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-11T20:56:07.268Z",
+      "lastDetectedAt": "2026-12-12T11:08:24.062Z",
+      "lastStars": 4,
+      "lastPush": "2026-08-24",
+      "lastKnownUrl": "https://github.com/XiLuovo/dsh-session-timeline"
+    },
+    {
       "repo": "Xplore-LAB/dsh-plugin-asmemory",
       "seen": 2,
       "firstDetectedAt": "2026-08-25T05:50:50.672Z",
@@ -1836,15 +1845,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "XiLuovo/dsh-session-timeline",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-11T20:56:07.268Z",
-      "lastDetectedAt": "2026-12-11T20:56:07.269Z",
-      "lastStars": 4,
-      "lastPush": "2026-08-24",
-      "lastKnownUrl": "https://github.com/XiLuovo/dsh-session-timeline"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

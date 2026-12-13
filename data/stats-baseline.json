@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T11:08:24.204Z",
+ "ts": "2026-12-13T02:56:48.463Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -23,6 +23,7 @@
   "agent-knock-knock",
   "agent-loop-workflow",
   "agent-memory",
+  "agent-memory-cremator",
   "agent-plaza",
   "agent-qa",
   "agent-skills",
@@ -539,6 +540,7 @@
   "dsh-audio-dub",
   "dsh-audit-bundle",
   "dsh-aura-scheduler",
+  "dsh-aurabot",
   "dsh-aurabot-qq",
   "dsh-aurabot-qq-aureth-labs",
   "dsh-auth-cookie-guard",

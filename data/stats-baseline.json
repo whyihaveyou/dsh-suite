@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T02:56:48.463Z",
+ "ts": "2026-12-13T17:45:28.403Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -760,6 +760,7 @@
   "dsh-code-lens",
   "dsh-code-review",
   "dsh-code-review-michengai",
+  "dsh-codearts",
   "dsh-codebuddy",
   "dsh-codegraph",
   "dsh-codex",
@@ -870,6 +871,7 @@
   "dsh-cyber-particle",
   "dsh-cyber-sec",
   "dsh-cyberdog-speech-sherpa",
+  "dsh-cyberegg",
   "dsh-cyberpunk-theme",
   "dsh-cyberworkstation",
   "dsh-cyrene-theme",
@@ -1488,6 +1490,7 @@
   "dsh-memoir",
   "dsh-memory",
   "dsh-memory-amengclass",
+  "dsh-memory-bond",
   "dsh-memory-director",
   "dsh-memory-eternal",
   "dsh-memory-evolve",

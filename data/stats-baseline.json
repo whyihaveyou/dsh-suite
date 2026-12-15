@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T07:56:36.395Z",
+ "ts": "2026-12-15T05:10:29.234Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -46,6 +46,7 @@
   "agy-staff",
   "ai-animation",
   "ai-art-engine",
+  "ai-fiction-writer",
   "ai-inner-os",
   "ai-keyboard",
   "ai-monitor",
@@ -3321,6 +3322,7 @@
   "pa-dsh",
   "pack-agent",
   "paper-plane-x",
+  "paperecho",
   "papermachine",
   "papi",
   "parallax",

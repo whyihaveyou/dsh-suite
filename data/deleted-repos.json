@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:56:36.302Z",
+  "generated_at": "2026-12-15T05:10:29.100Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1658,6 +1658,15 @@
       "lastKnownUrl": "https://github.com/yun520-1/deepseek-heartflow"
     },
     {
+      "repo": "yushang657/DSH-YS-pojia",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-14T07:56:36.176Z",
+      "lastDetectedAt": "2026-12-15T05:10:29.082Z",
+      "lastStars": 372,
+      "lastPush": "2026-12-13",
+      "lastKnownUrl": "https://github.com/yushang657/DSH-YS-pojia"
+    },
+    {
       "repo": "yxxbc/dsh-balance-plugin",
       "seen": 2,
       "firstDetectedAt": "2026-12-09T21:01:30.760Z",
@@ -1845,15 +1854,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "yushang657/DSH-YS-pojia",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-14T07:56:36.176Z",
-      "lastDetectedAt": "2026-12-14T07:56:36.177Z",
-      "lastStars": 372,
-      "lastPush": "2026-12-13",
-      "lastKnownUrl": "https://github.com/yushang657/DSH-YS-pojia"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

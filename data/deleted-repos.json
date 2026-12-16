@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:10:29.100Z",
+  "generated_at": "2026-12-16T01:14:12.924Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1764,6 +1764,15 @@
       "lastStars": 17,
       "lastPush": "2026-08-16",
       "lastKnownUrl": "https://github.com/chokwinlee/deepseek-harness-desktop"
+    },
+    {
+      "repo": "demacia1314/dsh-airdrop",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-16T01:14:12.906Z",
+      "lastDetectedAt": "2026-12-16T01:14:12.907Z",
+      "lastStars": 8,
+      "lastPush": "2026-11-11",
+      "lastKnownUrl": "https://github.com/demacia1314/dsh-airdrop"
     },
     {
       "repo": "DSH-EAC/DSH-Desktop-EAC",

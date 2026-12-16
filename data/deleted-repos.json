@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:14:12.924Z",
+  "generated_at": "2026-12-16T12:27:12.427Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -387,6 +387,15 @@
       "lastStars": 1,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/Deklan-Deng/Dcode"
+    },
+    {
+      "repo": "demacia1314/dsh-airdrop",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-16T01:14:12.906Z",
+      "lastDetectedAt": "2026-12-16T12:27:12.409Z",
+      "lastStars": 8,
+      "lastPush": "2026-11-11",
+      "lastKnownUrl": "https://github.com/demacia1314/dsh-airdrop"
     },
     {
       "repo": "Demogorgon314/dsh-resume-plugin",
@@ -1766,15 +1775,6 @@
       "lastKnownUrl": "https://github.com/chokwinlee/deepseek-harness-desktop"
     },
     {
-      "repo": "demacia1314/dsh-airdrop",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-16T01:14:12.906Z",
-      "lastDetectedAt": "2026-12-16T01:14:12.907Z",
-      "lastStars": 8,
-      "lastPush": "2026-11-11",
-      "lastKnownUrl": "https://github.com/demacia1314/dsh-airdrop"
-    },
-    {
       "repo": "DSH-EAC/DSH-Desktop-EAC",
       "seen": 1,
       "firstDetectedAt": "2026-11-28T19:00:37.295Z",
@@ -1863,6 +1863,15 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "ReachGa0/dsh-desktop",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-16T12:27:12.410Z",
+      "lastDetectedAt": "2026-12-16T12:27:12.410Z",
+      "lastStars": 0,
+      "lastPush": "2026-09-10",
+      "lastKnownUrl": "https://github.com/ReachGa0/dsh-desktop"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

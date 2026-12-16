@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T01:14:13.052Z",
+ "ts": "2026-12-16T12:27:12.555Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1076,6 +1076,7 @@
   "dsh-factory-provider",
   "dsh-fail-logger",
   "dsh-failure-capsule",
+  "dsh-fam-pet",
   "dsh-familiar-memory",
   "dsh-fate-spectrum",
   "dsh-fde",
@@ -3099,6 +3100,7 @@
   "illusion-agent",
   "image-vision",
   "inferglow",
+  "infinite-context",
   "infographic",
   "infra-skills",
   "instant-games-open-mcp",
@@ -3539,6 +3541,7 @@
   "univer-workspace",
   "upstream-radar",
   "url-manager",
+  "utter",
   "verge-browser",
   "vibe-mathematics",
   "vibe-skills",

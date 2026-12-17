@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T09:52:57.931Z",
+ "ts": "2026-12-17T16:38:07.459Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -3110,6 +3110,7 @@
   "instant-games-open-mcp",
   "intent-flow",
   "intent-gate",
+  "intent-router",
   "interaction-doc",
   "interest-memory",
   "internalcot",
@@ -3409,6 +3410,7 @@
   "rea",
   "reactive-resume",
   "reactive-resume-reactive-resume",
+  "reason-studios-reason-13-intro",
   "reasonix-hermes",
   "recruiting-copilot",
   "reef",
@@ -3472,6 +3474,7 @@
   "skills-link",
   "skills-management",
   "skills-upstash",
+  "skydivekit",
   "slcatwujian-dsh-vision-plugin",
   "sleepy-character-lab",
   "smart-dsh",

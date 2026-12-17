@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T16:38:07.459Z",
+ "ts": "2026-12-17T21:15:54.937Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -861,6 +861,7 @@
   "dsh-crew",
   "dsh-crosstalk",
   "dsh-crw",
+  "dsh-cua-turbo",
   "dsh-cue-plugin",
   "dsh-cuigengji-plugin",
   "dsh-cursor-subscription",
@@ -1431,6 +1432,7 @@
   "dsh-lsp-actions",
   "dsh-m",
   "dsh-mac-desktop",
+  "dsh-mac-intel-desktop",
   "dsh-mac-vision",
   "dsh-macos-desktop",
   "dsh-maid-whale-ui",

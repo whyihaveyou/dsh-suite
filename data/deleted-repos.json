@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:55:44.509Z",
+  "generated_at": "2026-12-18T18:57:29.414Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1397,6 +1397,15 @@
       "lastKnownUrl": "https://github.com/stushansusu/dsh-miku-skin"
     },
     {
+      "repo": "sublatesublate-design/dsh-doctor-windows",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-18T13:55:44.354Z",
+      "lastDetectedAt": "2026-12-18T18:57:29.400Z",
+      "lastStars": 0,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/sublatesublate-design/dsh-doctor-windows"
+    },
+    {
       "repo": "suimi8/dsh-cost-ledger",
       "seen": 2,
       "firstDetectedAt": "2026-11-09T17:31:54.569Z",
@@ -1449,6 +1458,15 @@
       "lastStars": 19,
       "lastPush": "2026-08-26",
       "lastKnownUrl": "https://github.com/urzeye/dsh-outline"
+    },
+    {
+      "repo": "v587d/dsh-multimodal-skill",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-18T13:55:44.354Z",
+      "lastDetectedAt": "2026-12-18T18:57:29.401Z",
+      "lastStars": 0,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/v587d/dsh-multimodal-skill"
     },
     {
       "repo": "Vim0x3c/dsh-session-manager",
@@ -1881,24 +1899,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "sublatesublate-design/dsh-doctor-windows",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-18T13:55:44.354Z",
-      "lastDetectedAt": "2026-12-18T13:55:44.354Z",
-      "lastStars": 0,
-      "lastPush": "2026-08-14",
-      "lastKnownUrl": "https://github.com/sublatesublate-design/dsh-doctor-windows"
-    },
-    {
-      "repo": "v587d/dsh-multimodal-skill",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-18T13:55:44.354Z",
-      "lastDetectedAt": "2026-12-18T13:55:44.354Z",
-      "lastStars": 0,
-      "lastPush": "2026-08-14",
-      "lastKnownUrl": "https://github.com/v587d/dsh-multimodal-skill"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

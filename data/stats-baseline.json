@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T06:38:03.342Z",
+ "ts": "2026-12-18T13:55:44.604Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1069,6 +1069,7 @@
   "dsh-excel-chat",
   "dsh-expert-mode",
   "dsh-explain",
+  "dsh-explore",
   "dsh-explorer",
   "dsh-expression",
   "dsh-extension-hub",
@@ -1262,6 +1263,7 @@
   "dsh-hud",
   "dsh-humanize",
   "dsh-humanizer",
+  "dsh-hxm-bdmx",
   "dsh-hyperframes",
   "dsh-ide",
   "dsh-ide-git",
@@ -1610,6 +1612,7 @@
   "dsh-music-player",
   "dsh-music-plugin",
   "dsh-mygo",
+  "dsh-myintent",
   "dsh-nailong-desktop-pet",
   "dsh-naiwa-theme",
   "dsh-narrative-ledger",
@@ -1800,6 +1803,7 @@
   "dsh-plugin-browser",
   "dsh-plugin-browser-criscolthecoder",
   "dsh-plugin-browser-qichuang321",
+  "dsh-plugin-bundle",
   "dsh-plugin-call-me",
   "dsh-plugin-capabilities",
   "dsh-plugin-cas-kb",

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T00:39:24.956Z",
+ "ts": "2026-12-18T06:38:03.342Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -883,6 +883,7 @@
   "dsh-daily-fortune",
   "dsh-daily-progress",
   "dsh-damage-pulse",
+  "dsh-damping",
   "dsh-dania-voice",
   "dsh-dardar",
   "dsh-dashboard",

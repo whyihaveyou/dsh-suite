@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:39:24.843Z",
+  "generated_at": "2026-12-18T06:38:03.215Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1748,6 +1748,15 @@
       "lastKnownUrl": "https://github.com/zimixvx/dsh-archive-manager"
     },
     {
+      "repo": "ZK-Andy/dsh-continual-evolve",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-18T00:39:24.829Z",
+      "lastDetectedAt": "2026-12-18T06:38:03.199Z",
+      "lastStars": 23,
+      "lastPush": "2026-11-03",
+      "lastKnownUrl": "https://github.com/ZK-Andy/dsh-continual-evolve"
+    },
+    {
       "repo": "zoahdev/dsh-github-intelligence",
       "seen": 2,
       "firstDetectedAt": "2026-10-13T03:38:34.542Z",
@@ -1872,15 +1881,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "ZK-Andy/dsh-continual-evolve",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-18T00:39:24.829Z",
-      "lastDetectedAt": "2026-12-18T00:39:24.829Z",
-      "lastStars": 23,
-      "lastPush": "2026-11-03",
-      "lastKnownUrl": "https://github.com/ZK-Andy/dsh-continual-evolve"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

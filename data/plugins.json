@@ -1,7 +1,7 @@
 {
  "_meta": {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T21:15:54.841Z",
+  "generated_at": "2026-12-18T00:39:24.846Z",
   "source": "hourly refresh-stars (GitHub GraphQL)",
   "totals": {
    "plugins": 2345,
@@ -2263,7 +2263,7 @@
     "zh": "DSH Web UI 插件与皮肤合集：任务板、Git 面板等"
    },
    "author": "zhu1090093659",
-   "stars": 10840,
+   "stars": 10841,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -2308,7 +2308,7 @@
     "zh": "侧边栏完整工作台：文件渲染/终端/Git/子代理"
    },
    "author": "omdsh-dev",
-   "stars": 5515,
+   "stars": 5516,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -2327,7 +2327,7 @@
    "isOfficialBeta": false,
    "language": "TypeScript",
    "sourceNote": "",
-   "last_push": "2026-12-16",
+   "last_push": "2026-12-18",
    "evidence": {
     "level": 1,
     "l3Verified": false,
@@ -2398,7 +2398,7 @@
     "zh": "DSH Web 鲸鱼娘皮肤系列（深海女仆工坊）"
    },
    "author": "Small-tailqwq",
-   "stars": 3206,
+   "stars": 3207,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -2743,7 +2743,7 @@
     "zh": "会话内联渲染交互式 UI 组件"
    },
    "author": "omdsh-dev",
-   "stars": 1165,
+   "stars": 1166,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -4742,7 +4742,7 @@
    "isOfficialBeta": false,
    "language": "TypeScript",
    "sourceNote": "",
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "evidence": {
     "level": 1,
     "l3Verified": false,
@@ -7096,7 +7096,7 @@
     "zh": "DeepSeek Harness 首个视觉插件，纯文本模型看图。"
    },
    "author": "liustack",
-   "stars": 5192,
+   "stars": 5193,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -7231,7 +7231,7 @@
     "zh": "Chrome 侧边栏扩展，让 DSH 操控浏览器。"
    },
    "author": "Lum1104",
-   "stars": 1243,
+   "stars": 1244,
    "license": "BSD-3-Clause",
    "tags": [],
    "dsh": {
@@ -20097,7 +20097,7 @@
     "zh": "dsh-codex-subscription — DSH 插件（工具）"
    },
    "author": "WSL043",
-   "stars": 614,
+   "stars": 615,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -46311,7 +46311,7 @@
     "zh": "MCP 桥：让 ChatGPT Web 创建、查看、继续并控制 DSH 会话。"
    },
    "author": "jiezeng2004-design",
-   "stars": 28,
+   "stars": 29,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -49512,7 +49512,7 @@
     "zh": "Free web search provider for DeepSeek Harness - DuckDuckGo backend, no API key needed"
    },
    "author": "DDDMUC",
-   "stars": 2182,
+   "stars": 2184,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -50470,7 +50470,7 @@
    },
    "author": "KCNyu",
    "stars": 28,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -50733,7 +50733,7 @@
     "zh": "untranslated"
    },
    "author": "Vithrive",
-   "stars": 76,
+   "stars": 77,
    "last_push": "2026-12-14",
    "license": "MIT",
    "tags": [],
@@ -51360,7 +51360,7 @@
     "zh": "把 DSH 的 fs/shell 提供者换成 mirage 虚拟工作区：文件工具与 shell 命令作用于挂载的资源（RAM/磁盘/S3/Redis/Postgres/Slack/Gmail/Notion）而非宿主磁盘。"
    },
    "author": "strukto-ai",
-   "stars": 4054,
+   "stars": 4055,
    "license": "Apache-2.0",
    "tags": [
     "sandbox",
@@ -51384,7 +51384,7 @@
    "featured": false,
    "isOfficialBeta": false,
    "language": "TypeScript",
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "sourceNote": "投稿收录（issue #9）",
    "evidence": {
     "level": 1,
@@ -51461,8 +51461,8 @@
     "zh": "untranslated"
    },
    "author": "Nagi-ovo",
-   "stars": 20973,
-   "last_push": "2026-12-17",
+   "stars": 20975,
+   "last_push": "2026-12-18",
    "license": "GPL-3.0",
    "tags": [],
    "dsh": {
@@ -57880,8 +57880,8 @@
     "zh": "untranslated"
    },
    "author": "elysia395",
-   "stars": 10063,
-   "last_push": "2026-12-17",
+   "stars": 10065,
+   "last_push": "2026-12-18",
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -58045,8 +58045,8 @@
     "zh": "untranslated"
    },
    "author": "shanliuling",
-   "stars": 2161,
-   "last_push": "2026-12-17",
+   "stars": 2162,
+   "last_push": "2026-12-18",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -58243,7 +58243,7 @@
     "zh": "untranslated"
    },
    "author": "flizzywine",
-   "stars": 2024,
+   "stars": 2023,
    "last_push": "2026-12-17",
    "license": "unknown",
    "tags": [],
@@ -58706,7 +58706,7 @@
    },
    "author": "fatmo666",
    "stars": 5,
-   "last_push": "2026-12-13",
+   "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -59926,7 +59926,7 @@
     "zh": "untranslated"
    },
    "author": "MemTensor",
-   "stars": 12664,
+   "stars": 12665,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -60587,7 +60587,7 @@
    },
    "author": "WizisCool",
    "stars": 32,
-   "last_push": "2026-12-11",
+   "last_push": "2026-12-18",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -60784,7 +60784,7 @@
     "zh": "untranslated"
    },
    "author": "oil-oil",
-   "stars": 221,
+   "stars": 222,
    "last_push": "2026-12-10",
    "license": "MIT",
    "tags": [],
@@ -60917,7 +60917,7 @@
    },
    "author": "MichengAI",
    "stars": 329,
-   "last_push": "2026-12-16",
+   "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -61641,7 +61641,7 @@
    },
    "author": "kangjinghang",
    "stars": 14,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -62036,7 +62036,7 @@
     "zh": "untranslated"
    },
    "author": "worldwonderer",
-   "stars": 914,
+   "stars": 915,
    "last_push": "2026-12-15",
    "license": "MIT",
    "tags": [],
@@ -63554,7 +63554,7 @@
     "zh": "untranslated"
    },
    "author": "daha1216",
-   "stars": 755,
+   "stars": 756,
    "last_push": "2026-12-04",
    "license": "MIT",
    "tags": [],
@@ -64053,7 +64053,7 @@
     "zh": "给纯文本 DSH 智能体装上眼睛：内置免 key 免费视觉链 + 11 个像素级视觉工具，一条命令安装，无需 Python。"
    },
    "author": "ysr666",
-   "stars": 1322,
+   "stars": 1323,
    "license": "MIT",
    "tags": [
     "vision",
@@ -64077,7 +64077,7 @@
    "featured": false,
    "isOfficialBeta": false,
    "language": "JavaScript",
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "sourceNote": "投稿收录（issue #13）",
    "evidence": {
     "level": 1,
@@ -64516,7 +64516,7 @@
     "zh": "untranslated"
    },
    "author": "zenstory-ai",
-   "stars": 914,
+   "stars": 915,
    "last_push": "2026-12-15",
    "license": "MIT",
    "tags": [],
@@ -64813,7 +64813,7 @@
     "zh": "untranslated"
    },
    "author": "Minglink",
-   "stars": 5083,
+   "stars": 5084,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -66216,7 +66216,7 @@
    },
    "author": "Imzl-zl",
    "stars": 51,
-   "last_push": "2026-12-16",
+   "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -66380,8 +66380,8 @@
     "zh": "untranslated"
    },
    "author": "liguobao",
-   "stars": 4804,
-   "last_push": "2026-12-17",
+   "stars": 4809,
+   "last_push": "2026-12-18",
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -66479,7 +66479,7 @@
     "zh": "untranslated"
    },
    "author": "Minglink",
-   "stars": 5083,
+   "stars": 5084,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -66546,7 +66546,7 @@
    },
    "author": "huangruiteng",
    "stars": 6871,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -68327,7 +68327,7 @@
     "zh": "untranslated"
    },
    "author": "LiPu-jpg",
-   "stars": 1118,
+   "stars": 1119,
    "last_push": "2026-11-28",
    "license": "Apache-2.0",
    "tags": [],
@@ -68426,7 +68426,7 @@
     "zh": "DeepSeek Harness 通用 MCP 连接器与连接器市场：支持 OAuth 2.0 PKCE、API Key、stdio/HTTP、mcpServers JSON 导入、工具与 Prompt。"
    },
    "author": "duhu2000",
-   "stars": 164,
+   "stars": 163,
    "license": "MIT",
    "tags": [
     "mcp",
@@ -69042,7 +69042,7 @@
     "zh": "untranslated"
    },
    "author": "Minglink",
-   "stars": 5083,
+   "stars": 5084,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -69702,7 +69702,7 @@
     "zh": "untranslated"
    },
    "author": "WSK-build",
-   "stars": 890,
+   "stars": 891,
    "last_push": "2026-12-08",
    "license": "GPL-3.0",
    "tags": [],
@@ -70461,7 +70461,7 @@
     "zh": "untranslated"
    },
    "author": "Duskriver",
-   "stars": 458,
+   "stars": 459,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -70726,7 +70726,7 @@
    },
    "author": "loopx-project",
    "stars": 6871,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -70824,7 +70824,7 @@
     "zh": "untranslated"
    },
    "author": "omdsh-dev",
-   "stars": 1243,
+   "stars": 1244,
    "last_push": "2026-12-15",
    "license": "MIT",
    "tags": [],
@@ -71748,7 +71748,7 @@
     "zh": "untranslated"
    },
    "author": "zouyuxuan122",
-   "stars": 99337,
+   "stars": 99339,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -72177,8 +72177,8 @@
     "zh": "untranslated"
    },
    "author": "voyager-crew",
-   "stars": 20973,
-   "last_push": "2026-12-17",
+   "stars": 20975,
+   "last_push": "2026-12-18",
    "license": "GPL-3.0",
    "tags": [],
    "dsh": {
@@ -72640,7 +72640,7 @@
    },
    "author": "gcry13067381632-jpg",
    "stars": 296,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -72804,7 +72804,7 @@
     "zh": "untranslated"
    },
    "author": "kenryu42",
-   "stars": 2252,
+   "stars": 2254,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -73135,7 +73135,7 @@
    },
    "author": "sixtysevenlf",
    "stars": 2547,
-   "last_push": "2026-12-16",
+   "last_push": "2026-12-18",
    "license": "BSD-3-Clause",
    "tags": [],
    "dsh": {
@@ -73167,7 +73167,7 @@
     "zh": "untranslated"
    },
    "author": "Ebony-Vinyl",
-   "stars": 99337,
+   "stars": 99339,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -73662,7 +73662,7 @@
     "zh": "untranslated"
    },
    "author": "ppy-web",
-   "stars": 87,
+   "stars": 88,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -73761,7 +73761,7 @@
     "zh": "untranslated"
    },
    "author": "DSH-EAC",
-   "stars": 1542,
+   "stars": 1543,
    "last_push": "2026-10-25",
    "license": "unknown",
    "tags": [],
@@ -73828,7 +73828,7 @@
    },
    "author": "zaofan-make",
    "stars": 296,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -73959,7 +73959,7 @@
     "zh": "untranslated"
    },
    "author": "T-Auto",
-   "stars": 6404,
+   "stars": 6405,
    "last_push": "2026-12-17",
    "license": "NOASSERTION",
    "tags": [],
@@ -74091,7 +74091,7 @@
     "zh": "untranslated"
    },
    "author": "Ebony-Vinyl",
-   "stars": 1542,
+   "stars": 1543,
    "last_push": "2026-10-25",
    "license": "unknown",
    "tags": [],
@@ -74256,7 +74256,7 @@
     "zh": "untranslated"
    },
    "author": "FeiZhuLulu",
-   "stars": 10687,
+   "stars": 10688,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -74322,7 +74322,7 @@
     "zh": "untranslated"
    },
    "author": "EternalNight996",
-   "stars": 263,
+   "stars": 264,
    "last_push": "2026-12-15",
    "license": "MIT",
    "tags": [],
@@ -74487,7 +74487,7 @@
     "zh": "untranslated"
    },
    "author": "Fei2411",
-   "stars": 10687,
+   "stars": 10688,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -74817,7 +74817,7 @@
     "zh": "untranslated"
    },
    "author": "fourzkw",
-   "stars": 1130,
+   "stars": 1132,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -75049,7 +75049,7 @@
    },
    "author": "Yunado",
    "stars": 31,
-   "last_push": "2026-12-06",
+   "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -75345,7 +75345,7 @@
     "zh": "untranslated"
    },
    "author": "mmparko",
-   "stars": 7208,
+   "stars": 7210,
    "last_push": "2026-10-13",
    "license": "MIT",
    "tags": [],
@@ -75411,7 +75411,7 @@
     "zh": "untranslated"
    },
    "author": "iJetLi",
-   "stars": 249,
+   "stars": 250,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -76699,7 +76699,7 @@
    },
    "author": "muyuanjin",
    "stars": 29,
-   "last_push": "2026-12-12",
+   "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -76863,7 +76863,7 @@
     "zh": "untranslated"
    },
    "author": "blueziii",
-   "stars": 41,
+   "stars": 42,
    "last_push": "2026-11-05",
    "license": "MIT",
    "tags": [],
@@ -77094,7 +77094,7 @@
     "zh": "untranslated"
    },
    "author": "Fei2411",
-   "stars": 10687,
+   "stars": 10688,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -77358,7 +77358,7 @@
     "zh": "untranslated"
    },
    "author": "kingcharleslzy-ai",
-   "stars": 19777,
+   "stars": 19788,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -77886,7 +77886,7 @@
     "zh": "untranslated"
    },
    "author": "xiaoso456",
-   "stars": 343,
+   "stars": 342,
    "last_push": "2026-12-17",
    "license": "NOASSERTION",
    "tags": [],
@@ -79239,7 +79239,7 @@
     "zh": "untranslated"
    },
    "author": "ccch1mneyyy",
-   "stars": 61441,
+   "stars": 61552,
    "last_push": "2026-12-17",
    "license": "AGPL-3.0",
    "tags": [],
@@ -79569,7 +79569,7 @@
     "zh": "untranslated"
    },
    "author": "ZXEB",
-   "stars": 1020,
+   "stars": 1021,
    "last_push": "2026-12-12",
    "license": "MIT",
    "tags": [],
@@ -80130,7 +80130,7 @@
     "zh": "untranslated"
    },
    "author": "MerkyorLynn",
-   "stars": 433,
+   "stars": 432,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -80394,7 +80394,7 @@
     "zh": "untranslated"
    },
    "author": "thawline",
-   "stars": 155,
+   "stars": 156,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -80427,7 +80427,7 @@
     "zh": "untranslated"
    },
    "author": "OrderG-X",
-   "stars": 343,
+   "stars": 344,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -80526,7 +80526,7 @@
     "zh": "untranslated"
    },
    "author": "ZSeven-W",
-   "stars": 1259,
+   "stars": 1258,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -80691,7 +80691,7 @@
     "zh": "untranslated"
    },
    "author": "Tranquillitatis-Lab",
-   "stars": 433,
+   "stars": 432,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -80955,7 +80955,7 @@
     "zh": "untranslated"
    },
    "author": "WNLUO",
-   "stars": 994,
+   "stars": 996,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -81219,7 +81219,7 @@
     "zh": "untranslated"
    },
    "author": "CallMeGuLab",
-   "stars": 1717,
+   "stars": 1718,
    "last_push": "2026-12-01",
    "license": "Apache-2.0",
    "tags": [],
@@ -81285,7 +81285,7 @@
     "zh": "untranslated"
    },
    "author": "Burns1028",
-   "stars": 576,
+   "stars": 579,
    "last_push": "2026-12-15",
    "license": "MIT",
    "tags": [],
@@ -82242,7 +82242,7 @@
     "zh": "untranslated"
    },
    "author": "Jestions-dev",
-   "stars": 855,
+   "stars": 858,
    "last_push": "2026-12-15",
    "license": "MIT",
    "tags": [],
@@ -82836,7 +82836,7 @@
     "zh": "untranslated"
    },
    "author": "Minglink",
-   "stars": 2938,
+   "stars": 2939,
    "last_push": "2026-12-17",
    "license": "NOASSERTION",
    "tags": [],
@@ -82935,7 +82935,7 @@
     "zh": "untranslated"
    },
    "author": "Fei-Craft",
-   "stars": 10687,
+   "stars": 10688,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -83166,7 +83166,7 @@
     "zh": "untranslated"
    },
    "author": "gluztm",
-   "stars": 211,
+   "stars": 212,
    "last_push": "2026-12-17",
    "license": "AGPL-3.0",
    "tags": [],
@@ -83694,7 +83694,7 @@
     "zh": "untranslated"
    },
    "author": "wm-1688",
-   "stars": 258,
+   "stars": 259,
    "last_push": "2026-12-15",
    "license": "NOASSERTION",
    "tags": [],
@@ -83760,7 +83760,7 @@
     "zh": "untranslated"
    },
    "author": "superj0107",
-   "stars": 342,
+   "stars": 345,
    "last_push": "2026-12-15",
    "license": "NOASSERTION",
    "tags": [],
@@ -84024,7 +84024,7 @@
     "zh": "untranslated"
    },
    "author": "sleepy-zone",
-   "stars": 198,
+   "stars": 205,
    "last_push": "2026-12-17",
    "license": "NOASSERTION",
    "tags": [],
@@ -84288,7 +84288,7 @@
     "zh": "untranslated"
    },
    "author": "lqshow",
-   "stars": 54,
+   "stars": 55,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -84519,7 +84519,7 @@
     "zh": "untranslated"
    },
    "author": "howtomakeaname",
-   "stars": 152,
+   "stars": 153,
    "last_push": "2026-12-17",
    "license": "unknown",
    "tags": [],
@@ -84553,7 +84553,7 @@
    },
    "author": "bruc3van",
    "stars": 114,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -84585,7 +84585,7 @@
     "zh": "untranslated"
    },
    "author": "howtomakeaname",
-   "stars": 152,
+   "stars": 153,
    "last_push": "2026-12-17",
    "license": "unknown",
    "tags": [],
@@ -84620,7 +84620,7 @@
     "zh": "跨平台 AI 内容发现 Agent（B站/小红书/抖音等）"
    },
    "author": "whiteguo233",
-   "stars": 3941,
+   "stars": 3942,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -84756,7 +84756,7 @@
     "zh": "来自 pi 的编码 Agent（子代理/哈希行编辑/权限门）"
    },
    "author": "pulseaiclub",
-   "stars": 1047,
+   "stars": 1048,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -86558,7 +86558,7 @@
     "zh": "把离别化为温暖的 Skill（数字生命）。"
    },
    "author": "titanwings",
-   "stars": 27224,
+   "stars": 27226,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -86592,7 +86592,7 @@
     "zh": "新一代 source-available AI 工作台。"
    },
    "author": "Devin-AXIS",
-   "stars": 7417,
+   "stars": 7418,
    "license": "NOASSERTION",
    "tags": [],
    "dsh": {
@@ -86796,7 +86796,7 @@
     "zh": "补位 DSH 官方 TUI 空缺的终端界面，Claude Code 风格全屏交互。"
    },
    "author": "ccch1mneyyy",
-   "stars": 9154,
+   "stars": 9157,
    "license": "BSD-3-Clause",
    "tags": [],
    "dsh": {
@@ -86816,7 +86816,7 @@
    "language": "TypeScript",
    "sourceNote": "新增",
    "watchReason": "工具链",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "claude-paper",
@@ -86932,7 +86932,7 @@
     "zh": "用 agent 逆向工程任何东西。"
    },
    "author": "morluto",
-   "stars": 502835,
+   "stars": 502921,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -86952,7 +86952,7 @@
    "language": "TypeScript",
    "sourceNote": "新增",
    "watchReason": "蹭tag",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "awesome-dsh-plugin-awesome-dsh-plugin",
@@ -86966,7 +86966,7 @@
     "zh": "DSH 插件精选列表。"
    },
    "author": "awesome-dsh-plugin",
-   "stars": 26798,
+   "stars": 26799,
    "license": "CC0-1.0",
    "tags": [],
    "dsh": {
@@ -87136,7 +87136,7 @@
     "zh": "面向 agent 的纯数学：搜索例子与反例。"
    },
    "author": "morluto",
-   "stars": 381,
+   "stars": 382,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -87204,7 +87204,7 @@
     "zh": "帮助 agent 追踪、剖析与理解的运行时证据。"
    },
    "author": "morluto",
-   "stars": 244,
+   "stars": 245,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -87374,7 +87374,7 @@
     "zh": "面向 agent 的代码智能：找到真正相关的代码。"
    },
    "author": "morluto",
-   "stars": 203,
+   "stars": 204,
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -87496,7 +87496,7 @@
    "language": "TypeScript",
    "sourceNote": "新增",
    "watchReason": "工具链",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "deepseekharnessdesktop",
@@ -87632,7 +87632,7 @@
    "language": "TypeScript",
    "sourceNote": "新增",
    "watchReason": "工具链",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "re-framework",
@@ -88496,7 +88496,7 @@
     "zh": "帮 agent 找到它们寻找的 smoking gun。"
    },
    "author": "morluto",
-   "stars": 83,
+   "stars": 84,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -92474,7 +92474,7 @@
     "zh": "dsh-permission-rules — DSH 插件（其他）"
    },
    "author": "PerryLink",
-   "stars": 137,
+   "stars": 138,
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -94023,7 +94023,7 @@
    "language": "Astro",
    "sourceNote": "新增",
    "watchReason": "工具链",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "dsh-task-console",
@@ -94173,7 +94173,7 @@
     "zh": "dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（解压即跑）、SAF 目录桥、保活服务、看门狗、运行时在线更新。"
    },
    "author": "kelai141",
-   "stars": 1218,
+   "stars": 1217,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -94275,7 +94275,7 @@
     "zh": "LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with Claude Code, OpenCl…"
    },
    "author": "mnemon-dev",
-   "stars": 793,
+   "stars": 795,
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -95159,7 +95159,7 @@
     "zh": "The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场"
    },
    "author": "dsh-market",
-   "stars": 14978,
+   "stars": 14981,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -97899,7 +97899,7 @@
    "language": "Python",
    "sourceNote": "auto",
    "watchReason": "蹭tag",
-   "last_push": "2026-12-14"
+   "last_push": "2026-12-18"
   },
   {
    "id": "deepseek-harness-sdk-rs",
@@ -97947,7 +97947,7 @@
     "zh": "The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landin…"
    },
    "author": "nexu-io",
-   "stars": 112602,
+   "stars": 112617,
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -99715,7 +99715,7 @@
     "zh": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion a…"
    },
    "author": "tt-a1i",
-   "stars": 111843,
+   "stars": 111869,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -99735,7 +99735,7 @@
    "language": "HTML",
    "sourceNote": "auto",
    "watchReason": "蹭tag",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "petdex",
@@ -99851,7 +99851,7 @@
     "zh": "(无描述)"
    },
    "author": "zhoushoujianwork",
-   "stars": 1598,
+   "stars": 1600,
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -99973,7 +99973,7 @@
    "language": "Shell",
    "sourceNote": "auto",
    "watchReason": "工具链",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "dsh-token-usage-laoyuehanni",
@@ -105597,7 +105597,7 @@
     "zh": "The World's First Unified Virtual Filesystem For AI Agents"
    },
    "author": "strukto-ai",
-   "stars": 4054,
+   "stars": 4055,
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -105617,7 +105617,7 @@
    "language": "TypeScript",
    "sourceNote": "auto",
    "watchReason": "蹭tag",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "aegis",
@@ -106705,7 +106705,7 @@
    "language": "TypeScript",
    "sourceNote": "auto",
    "watchReason": "工具链",
-   "last_push": "2026-12-16"
+   "last_push": "2026-12-18"
   },
   {
    "id": "working-activity",
@@ -107263,7 +107263,7 @@
     "zh": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install…"
    },
    "author": "superdesigndev",
-   "stars": 1169,
+   "stars": 1170,
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -107297,7 +107297,7 @@
     "zh": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn"
    },
    "author": "superdesigndev",
-   "stars": 11039,
+   "stars": 11046,
    "license": "NOASSERTION",
    "tags": [],
    "dsh": {
@@ -107317,7 +107317,7 @@
    "language": "Python",
    "sourceNote": "auto",
    "watchReason": "蹭tag",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "minara-skills",
@@ -107861,7 +107861,7 @@
    "language": "Python",
    "sourceNote": "auto",
    "watchReason": "蹭tag",
-   "last_push": "2026-12-17"
+   "last_push": "2026-12-18"
   },
   {
    "id": "dsh-whale-pet-rongzi5",
@@ -108113,7 +108113,7 @@
     "zh": "untranslated"
    },
    "author": "ZSeven-W",
-   "stars": 7635,
+   "stars": 7637,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -108351,7 +108351,7 @@
     "zh": "untranslated"
    },
    "author": "freestylefly",
-   "stars": 36743,
+   "stars": 36744,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -108726,7 +108726,7 @@
    },
    "author": "EthanYoQ",
    "stars": 3390,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "GPL-3.0",
    "tags": [],
    "dsh": {
@@ -109099,7 +109099,7 @@
     "zh": "untranslated"
    },
    "author": "GCWing",
-   "stars": 4820,
+   "stars": 4821,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -109643,7 +109643,7 @@
     "zh": "untranslated"
    },
    "author": "volcengine",
-   "stars": 43800,
+   "stars": 43802,
    "last_push": "2026-12-17",
    "license": "AGPL-3.0",
    "tags": [],
@@ -110085,8 +110085,8 @@
     "zh": "untranslated"
    },
    "author": "liguobao",
-   "stars": 4804,
-   "last_push": "2026-12-17",
+   "stars": 4809,
+   "last_push": "2026-12-18",
    "license": "unknown",
    "tags": [],
    "dsh": {
@@ -110357,7 +110357,7 @@
     "zh": "untranslated"
    },
    "author": "hairyf",
-   "stars": 3727,
+   "stars": 3728,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -110902,7 +110902,7 @@
    },
    "author": "hashgraph-online",
    "stars": 1155,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -111241,7 +111241,7 @@
     "zh": "untranslated"
    },
    "author": "walkinglabs",
-   "stars": 27283,
+   "stars": 27287,
    "last_push": "2026-11-24",
    "license": "MIT",
    "tags": [],
@@ -111275,7 +111275,7 @@
     "zh": "untranslated"
    },
    "author": "Alisa0808",
-   "stars": 3648,
+   "stars": 3649,
    "last_push": "2026-10-05",
    "license": "MIT",
    "tags": [],
@@ -111411,7 +111411,7 @@
     "zh": "untranslated"
    },
    "author": "Tencent",
-   "stars": 11140,
+   "stars": 11141,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -112023,7 +112023,7 @@
     "zh": "untranslated"
    },
    "author": "esengine",
-   "stars": 35935,
+   "stars": 35936,
    "last_push": "2026-11-12",
    "license": "MIT",
    "tags": [],
@@ -114879,7 +114879,7 @@
     "zh": "untranslated"
    },
    "author": "EverMind-AI",
-   "stars": 718,
+   "stars": 719,
    "last_push": "2026-12-03",
    "license": "Apache-2.0",
    "tags": [],
@@ -115084,7 +115084,7 @@
    },
    "author": "nocobase",
    "stars": 25307,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "NOASSERTION",
    "tags": [],
    "dsh": {
@@ -115151,7 +115151,7 @@
     "zh": "untranslated"
    },
    "author": "ruvnet",
-   "stars": 84597,
+   "stars": 84613,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -115389,7 +115389,7 @@
     "zh": "untranslated"
    },
    "author": "titanwings",
-   "stars": 27224,
+   "stars": 27226,
    "last_push": "2026-10-13",
    "license": "MIT",
    "tags": [],
@@ -115457,7 +115457,7 @@
     "zh": "untranslated"
    },
    "author": "zhu1090093659",
-   "stars": 10840,
+   "stars": 10841,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -115559,7 +115559,7 @@
     "zh": "untranslated"
    },
    "author": "dsh-tauri-desk",
-   "stars": 3727,
+   "stars": 3728,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -116036,7 +116036,7 @@
    },
    "author": "MichengAI",
    "stars": 141,
-   "last_push": "2026-12-16",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -117225,7 +117225,7 @@
     "zh": "untranslated"
    },
    "author": "Unclecheng-li",
-   "stars": 1967,
+   "stars": 1968,
    "last_push": "2026-10-26",
    "license": "MIT",
    "tags": [],
@@ -117667,7 +117667,7 @@
     "zh": "untranslated"
    },
    "author": "duhu2000",
-   "stars": 164,
+   "stars": 163,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -117837,7 +117837,7 @@
     "zh": "untranslated"
    },
    "author": "anbeime",
-   "stars": 10526,
+   "stars": 10528,
    "last_push": "2026-12-17",
    "license": "unknown",
    "tags": [],
@@ -118279,7 +118279,7 @@
     "zh": "untranslated"
    },
    "author": "OpenPetsHQ",
-   "stars": 1459,
+   "stars": 1460,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -118653,7 +118653,7 @@
     "zh": "untranslated"
    },
    "author": "GCWing",
-   "stars": 4820,
+   "stars": 4821,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -118857,7 +118857,7 @@
     "zh": "untranslated"
    },
    "author": "himovo",
-   "stars": 863,
+   "stars": 864,
    "last_push": "2026-12-13",
    "license": "NOASSERTION",
    "tags": [],
@@ -119673,7 +119673,7 @@
     "zh": "untranslated"
    },
    "author": "dsh-tauri",
-   "stars": 3727,
+   "stars": 3728,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -119843,7 +119843,7 @@
     "zh": "untranslated"
    },
    "author": "dataelement",
-   "stars": 20626,
+   "stars": 20681,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -119877,7 +119877,7 @@
     "zh": "untranslated"
    },
    "author": "ranxianglei",
-   "stars": 9496,
+   "stars": 9500,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -120319,7 +120319,7 @@
     "zh": "untranslated"
    },
    "author": "Miaotofu01",
-   "stars": 1676,
+   "stars": 1677,
    "last_push": "2026-12-16",
    "license": "MIT",
    "tags": [],
@@ -120353,7 +120353,7 @@
     "zh": "untranslated"
    },
    "author": "anywhere-labs",
-   "stars": 4141,
+   "stars": 4143,
    "last_push": "2026-12-17",
    "license": "unknown",
    "tags": [],
@@ -121340,7 +121340,7 @@
    },
    "author": "Imzl-zl",
    "stars": 51,
-   "last_push": "2026-12-16",
+   "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
    "dsh": {
@@ -121849,7 +121849,7 @@
     "zh": "untranslated"
    },
    "author": "iflytek",
-   "stars": 5572,
+   "stars": 5573,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -122223,7 +122223,7 @@
     "zh": "untranslated"
    },
    "author": "oceanbase",
-   "stars": 2356,
+   "stars": 2363,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -123447,7 +123447,7 @@
     "zh": "untranslated"
    },
    "author": "zkforge",
-   "stars": 131,
+   "stars": 133,
    "last_push": "2026-12-07",
    "license": "NOASSERTION",
    "tags": [],
@@ -123651,7 +123651,7 @@
     "zh": "untranslated"
    },
    "author": "DayuanJiang",
-   "stars": 37614,
+   "stars": 37615,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -123821,7 +123821,7 @@
     "zh": "untranslated"
    },
    "author": "alchaincyf",
-   "stars": 40667,
+   "stars": 40669,
    "last_push": "2026-12-10",
    "license": "MIT",
    "tags": [],
@@ -123923,7 +123923,7 @@
     "zh": "untranslated"
    },
    "author": "alchaincyf",
-   "stars": 32459,
+   "stars": 32461,
    "last_push": "2026-12-10",
    "license": "MIT",
    "tags": [],
@@ -124127,7 +124127,7 @@
     "zh": "untranslated"
    },
    "author": "yikart",
-   "stars": 29870,
+   "stars": 29906,
    "last_push": "2026-12-14",
    "license": "MIT",
    "tags": [],
@@ -124195,7 +124195,7 @@
     "zh": "untranslated"
    },
    "author": "helloHub1212",
-   "stars": 3884,
+   "stars": 3886,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -124399,7 +124399,7 @@
     "zh": "untranslated"
    },
    "author": "tw93",
-   "stars": 78361,
+   "stars": 78367,
    "last_push": "2026-12-17",
    "license": "GPL-3.0",
    "tags": [],
@@ -124433,7 +124433,7 @@
     "zh": "untranslated"
    },
    "author": "openBitFun",
-   "stars": 4820,
+   "stars": 4821,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -124807,8 +124807,8 @@
     "zh": "untranslated"
    },
    "author": "nexu-io",
-   "stars": 20199,
-   "last_push": "2026-12-17",
+   "stars": 20206,
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -124875,7 +124875,7 @@
     "zh": "untranslated"
    },
    "author": "kunkundi",
-   "stars": 14256,
+   "stars": 14263,
    "last_push": "2026-12-17",
    "license": "NOASSERTION",
    "tags": [],
@@ -125352,7 +125352,7 @@
    },
    "author": "bruc3van",
    "stars": 114,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -125691,8 +125691,8 @@
     "zh": "untranslated"
    },
    "author": "ai-timon",
-   "stars": 1002,
-   "last_push": "2026-12-17",
+   "stars": 1003,
+   "last_push": "2026-12-18",
    "license": "AGPL-3.0",
    "tags": [],
    "dsh": {
@@ -126065,7 +126065,7 @@
     "zh": "untranslated"
    },
    "author": "mvanhorn",
-   "stars": 85348,
+   "stars": 85374,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -126133,7 +126133,7 @@
     "zh": "untranslated"
    },
    "author": "QuestMeet",
-   "stars": 239,
+   "stars": 242,
    "last_push": "2026-12-17",
    "license": "MIT",
    "tags": [],
@@ -126439,7 +126439,7 @@
     "zh": "untranslated"
    },
    "author": "nexu-io",
-   "stars": 7114,
+   "stars": 7120,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -126541,8 +126541,8 @@
     "zh": "untranslated"
    },
    "author": "rohitg00",
-   "stars": 30976,
-   "last_push": "2026-12-17",
+   "stars": 30975,
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -127358,7 +127358,7 @@
    },
    "author": "hermes-labs-ai",
    "stars": 157,
-   "last_push": "2026-12-17",
+   "last_push": "2026-12-18",
    "license": "Apache-2.0",
    "tags": [],
    "dsh": {
@@ -127527,7 +127527,7 @@
     "zh": "untranslated"
    },
    "author": "nexu-io",
-   "stars": 989,
+   "stars": 1030,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -127595,7 +127595,7 @@
     "zh": "untranslated"
    },
    "author": "nexu-io",
-   "stars": 989,
+   "stars": 1029,
    "last_push": "2026-12-17",
    "license": "Apache-2.0",
    "tags": [],
@@ -127697,7 +127697,7 @@
     "zh": "untranslated"
    },
    "author": "Santoshs2000",
-   "stars": 110,
+   "stars": 124,
    "last_push": "2026-12-17",
    "license": "NOASSERTION",
    "tags": [],

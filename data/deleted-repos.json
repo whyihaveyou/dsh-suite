@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:46:53.867Z",
+  "generated_at": "2026-12-18T00:39:24.843Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1872,6 +1872,15 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "ZK-Andy/dsh-continual-evolve",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-18T00:39:24.829Z",
+      "lastDetectedAt": "2026-12-18T00:39:24.829Z",
+      "lastStars": 23,
+      "lastPush": "2026-11-03",
+      "lastKnownUrl": "https://github.com/ZK-Andy/dsh-continual-evolve"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

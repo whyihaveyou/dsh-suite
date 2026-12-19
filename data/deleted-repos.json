@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:28:21.195Z",
+  "generated_at": "2026-12-19T22:11:26.344Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -486,6 +486,15 @@
       "lastStars": 195,
       "lastPush": "2026-11-18",
       "lastKnownUrl": "https://github.com/EricWang1358/dsh-web-studyhub"
+    },
+    {
+      "repo": "EthanYoQ/Invoice-Downloader",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-19T18:28:21.179Z",
+      "lastDetectedAt": "2026-12-19T22:11:26.331Z",
+      "lastStars": 568,
+      "lastPush": "2026-12-08",
+      "lastKnownUrl": "https://github.com/EthanYoQ/Invoice-Downloader"
     },
     {
       "repo": "extracurricular-ai/dsh-filesnap",
@@ -1908,15 +1917,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "EthanYoQ/Invoice-Downloader",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-19T18:28:21.179Z",
-      "lastDetectedAt": "2026-12-19T18:28:21.179Z",
-      "lastStars": 568,
-      "lastPush": "2026-12-08",
-      "lastKnownUrl": "https://github.com/EthanYoQ/Invoice-Downloader"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

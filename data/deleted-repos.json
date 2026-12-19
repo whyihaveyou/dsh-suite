@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:57:14.222Z",
+  "generated_at": "2026-12-19T14:13:14.319Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -90,6 +90,15 @@
       "lastStars": 964,
       "lastPush": "2026-08-20",
       "lastKnownUrl": "https://github.com/Anil-matcha/awesome-dsh-plugin"
+    },
+    {
+      "repo": "Anionex/dsh-eye-care",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-19T07:57:14.075Z",
+      "lastDetectedAt": "2026-12-19T14:13:14.179Z",
+      "lastStars": 2,
+      "lastPush": "2026-11-29",
+      "lastKnownUrl": "https://github.com/Anionex/dsh-eye-care"
     },
     {
       "repo": "aresbit/MateBot",
@@ -1800,15 +1809,6 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
-    },
-    {
-      "repo": "Anionex/dsh-eye-care",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-19T07:57:14.075Z",
-      "lastDetectedAt": "2026-12-19T07:57:14.076Z",
-      "lastStars": 2,
-      "lastPush": "2026-11-29",
-      "lastKnownUrl": "https://github.com/Anionex/dsh-eye-care"
     },
     {
       "repo": "chokwinlee/deepseek-harness-desktop",

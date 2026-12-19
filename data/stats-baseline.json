@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T07:57:14.326Z",
+ "ts": "2026-12-19T14:13:14.417Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1118,6 +1118,7 @@
   "dsh-find-plugins",
   "dsh-find-skill",
   "dsh-firecrawl",
+  "dsh-firmware",
   "dsh-fish",
   "dsh-fish-buddy",
   "dsh-fish-memory",

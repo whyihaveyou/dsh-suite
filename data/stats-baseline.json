@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T13:22:11.937Z",
+ "ts": "2026-12-20T18:25:22.498Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -1234,6 +1234,7 @@
   "dsh-headroom-giter00",
   "dsh-heartbeat",
   "dsh-heatmap",
+  "dsh-help-me-to-ask",
   "dsh-her-eyes",
   "dsh-hermes-memory-bridge",
   "dsh-history",
@@ -2150,6 +2151,7 @@
   "dsh-read-image",
   "dsh-read-url",
   "dsh-realman-studio",
+  "dsh-realvoice",
   "dsh-reasoning-effort",
   "dsh-reasoning-effort-hdbzq",
   "dsh-reasoning-settings",
@@ -3382,6 +3384,7 @@
   "plugin-switch",
   "plugin-team-board",
   "plugin-template",
+  "plugin-usage-monitor",
   "pointy",
   "polaris",
   "polymarket-proxy",

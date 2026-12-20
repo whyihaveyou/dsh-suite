@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:11:26.344Z",
+  "generated_at": "2026-12-20T06:22:15.037Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1818,6 +1818,15 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
+    },
+    {
+      "repo": "CeilCelia/dsh-eli-mode",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-20T06:22:15.018Z",
+      "lastDetectedAt": "2026-12-20T06:22:15.018Z",
+      "lastStars": 6,
+      "lastPush": "2026-08-22",
+      "lastKnownUrl": "https://github.com/CeilCelia/dsh-eli-mode"
     },
     {
       "repo": "chokwinlee/deepseek-harness-desktop",

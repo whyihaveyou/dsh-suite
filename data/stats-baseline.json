@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T02:07:19.185Z",
+ "ts": "2026-12-21T08:57:11.805Z",
  "ids": [
   "7d7d",
   "8x-skills",
@@ -2111,6 +2111,7 @@
   "dsh-purge-lanjingod",
   "dsh-purge-mmparko",
   "dsh-purge-optimized",
+  "dsh-purge-optimized-lunat0c",
   "dsh-purge-plus",
   "dsh-purge-realmisakamikoto",
   "dsh-purge-safe",
@@ -3282,6 +3283,7 @@
   "nuwa-skill",
   "octie-dsh-plugin",
   "odai",
+  "officelab",
   "ofm-extensions",
   "oh-dsh",
   "oh-dsh-desktop",
@@ -3609,6 +3611,7 @@
   "whaleisle",
   "whalekit",
   "widget-dock",
+  "wildcrane",
   "wisle",
   "workbuddy-to-dsh",
   "workbuddyskillgroups4dsh",

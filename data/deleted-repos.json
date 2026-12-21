@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:22:11.804Z",
+  "generated_at": "2026-12-21T19:00:12.142Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1926,6 +1926,15 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "spike-faye-lei/spike-faye-lei-dsh-skills",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-21T19:00:12.126Z",
+      "lastDetectedAt": "2026-12-21T19:00:12.126Z",
+      "lastStars": 0,
+      "lastPush": "2026-09-29",
+      "lastKnownUrl": "https://github.com/spike-faye-lei/spike-faye-lei-dsh-skills"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

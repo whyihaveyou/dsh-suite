@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:00:12.142Z",
+  "generated_at": "2026-12-22T01:27:49.203Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1397,6 +1397,15 @@
       "lastKnownUrl": "https://github.com/sparkmio/dsh-sfversion"
     },
     {
+      "repo": "spike-faye-lei/spike-faye-lei-dsh-skills",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-21T19:00:12.126Z",
+      "lastDetectedAt": "2026-12-22T01:27:49.191Z",
+      "lastStars": 0,
+      "lastPush": "2026-09-29",
+      "lastKnownUrl": "https://github.com/spike-faye-lei/spike-faye-lei-dsh-skills"
+    },
+    {
       "repo": "StarChen-Cycler/octie-dsh-plugin",
       "seen": 2,
       "firstDetectedAt": "2026-10-13T19:22:28.893Z",
@@ -1928,13 +1937,13 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "spike-faye-lei/spike-faye-lei-dsh-skills",
+      "repo": "kuailexiaozixin/fasthtml-desktop",
       "seen": 1,
-      "firstDetectedAt": "2026-12-21T19:00:12.126Z",
-      "lastDetectedAt": "2026-12-21T19:00:12.126Z",
+      "firstDetectedAt": "2026-12-22T01:27:49.192Z",
+      "lastDetectedAt": "2026-12-22T01:27:49.192Z",
       "lastStars": 0,
-      "lastPush": "2026-09-29",
-      "lastKnownUrl": "https://github.com/spike-faye-lei/spike-faye-lei-dsh-skills"
+      "lastPush": "2026-12-15",
+      "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

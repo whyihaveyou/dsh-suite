@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:19:56.328Z",
+  "generated_at": "2026-12-23T22:01:27.624Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1980,6 +1980,15 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
+    },
+    {
+      "repo": "woodcocoonsnap/Hummingbot-Market-Making-Bot",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-23T22:01:27.516Z",
+      "lastDetectedAt": "2026-12-23T22:01:27.516Z",
+      "lastStars": 66,
+      "lastPush": "2026-12-22",
+      "lastKnownUrl": "https://github.com/woodcocoonsnap/Hummingbot-Market-Making-Bot"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

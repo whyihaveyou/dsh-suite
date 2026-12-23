@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:27:49.203Z",
+  "generated_at": "2026-12-23T17:19:56.328Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1836,6 +1836,42 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-23T17:19:56.315Z",
+      "lastDetectedAt": "2026-12-23T17:19:56.315Z",
+      "lastStars": 71107,
+      "lastPush": "2026-12-23",
+      "lastKnownUrl": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-23T17:19:56.316Z",
+      "lastDetectedAt": "2026-12-23T17:19:56.316Z",
+      "lastStars": 9328,
+      "lastPush": "2026-12-23",
+      "lastKnownUrl": "https://github.com/ccch1mneyyy/dsh-TUI"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-working-activity",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-23T17:19:56.316Z",
+      "lastDetectedAt": "2026-12-23T17:19:56.316Z",
+      "lastStars": 3,
+      "lastPush": "2026-08-15",
+      "lastKnownUrl": "https://github.com/ccch1mneyyy/dsh-working-activity"
+    },
+    {
+      "repo": "ccch1mneyyy/working-activity",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-23T17:19:56.316Z",
+      "lastDetectedAt": "2026-12-23T17:19:56.316Z",
+      "lastStars": 628,
+      "lastPush": "2026-12-12",
+      "lastKnownUrl": "https://github.com/ccch1mneyyy/working-activity"
     },
     {
       "repo": "chokwinlee/deepseek-harness-desktop",

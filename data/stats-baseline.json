@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T03:09:37.565Z",
+ "ts": "2026-12-25T10:35:04.058Z",
  "ids": [
   "2caudio-breeze-2",
   "7d7d",
@@ -28,6 +28,7 @@
   "agent-memory-cremator",
   "agent-os",
   "agent-plaza",
+  "agent-plugin",
   "agent-qa",
   "agent-skills",
   "agent-skills-octoparse",
@@ -888,6 +889,7 @@
   "dsh-daily-progress",
   "dsh-damage-pulse",
   "dsh-damping",
+  "dsh-damping-parsonbyte",
   "dsh-dania-voice",
   "dsh-dardar",
   "dsh-dashboard",

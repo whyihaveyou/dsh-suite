@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:48:39.071Z",
+  "generated_at": "2026-12-25T22:58:36.379Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -108,6 +108,24 @@
       "lastStars": 45,
       "lastPush": "2026-05-24",
       "lastKnownUrl": "https://github.com/aresbit/MateBot"
+    },
+    {
+      "repo": "ARFCON/dsh-hotplug-hub",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-25T17:48:39.055Z",
+      "lastDetectedAt": "2026-12-25T22:58:36.364Z",
+      "lastStars": 28,
+      "lastPush": "2026-08-30",
+      "lastKnownUrl": "https://github.com/ARFCON/dsh-hotplug-hub"
+    },
+    {
+      "repo": "ARFCON/dsh-hub-DSH",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-25T17:48:39.055Z",
+      "lastDetectedAt": "2026-12-25T22:58:36.364Z",
+      "lastStars": 3,
+      "lastPush": "2026-08-22",
+      "lastKnownUrl": "https://github.com/ARFCON/dsh-hub-DSH"
     },
     {
       "repo": "axelfreeman/marketing-mindset",
@@ -1845,24 +1863,6 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
-    },
-    {
-      "repo": "ARFCON/dsh-hotplug-hub",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-25T17:48:39.055Z",
-      "lastDetectedAt": "2026-12-25T17:48:39.055Z",
-      "lastStars": 28,
-      "lastPush": "2026-08-30",
-      "lastKnownUrl": "https://github.com/ARFCON/dsh-hotplug-hub"
-    },
-    {
-      "repo": "ARFCON/dsh-hub-DSH",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-25T17:48:39.055Z",
-      "lastDetectedAt": "2026-12-25T17:48:39.055Z",
-      "lastStars": 3,
-      "lastPush": "2026-08-22",
-      "lastKnownUrl": "https://github.com/ARFCON/dsh-hub-DSH"
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",

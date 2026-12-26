@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:01:35.207Z",
+  "generated_at": "2026-12-26T16:27:57.653Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1055,6 +1055,15 @@
       "lastKnownUrl": "https://github.com/masknull/dsh-workbuddy-connect"
     },
     {
+      "repo": "math-lrz/dsh-theme-pack",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-26T10:01:35.107Z",
+      "lastDetectedAt": "2026-12-26T16:27:57.643Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/math-lrz/dsh-theme-pack"
+    },
+    {
       "repo": "maxwell-feng/dsh-windows-ocr",
       "seen": 2,
       "firstDetectedAt": "2026-09-28T22:05:05.661Z",
@@ -2007,15 +2016,6 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
-    },
-    {
-      "repo": "math-lrz/dsh-theme-pack",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-26T10:01:35.107Z",
-      "lastDetectedAt": "2026-12-26T10:01:35.107Z",
-      "lastStars": 2,
-      "lastPush": "2026-08-14",
-      "lastKnownUrl": "https://github.com/math-lrz/dsh-theme-pack"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

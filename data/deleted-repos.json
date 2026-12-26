@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:58:36.379Z",
+  "generated_at": "2026-12-26T10:01:35.207Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -2007,6 +2007,15 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
+    },
+    {
+      "repo": "math-lrz/dsh-theme-pack",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-26T10:01:35.107Z",
+      "lastDetectedAt": "2026-12-26T10:01:35.107Z",
+      "lastStars": 2,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/math-lrz/dsh-theme-pack"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

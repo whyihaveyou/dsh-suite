@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:27:57.653Z",
+  "generated_at": "2026-12-28T17:51:51.117Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -2016,6 +2016,15 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
+    },
+    {
+      "repo": "Qintsg/dsh-safe-delete",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-28T17:51:51.105Z",
+      "lastDetectedAt": "2026-12-28T17:51:51.105Z",
+      "lastStars": 1,
+      "lastPush": "2026-08-18",
+      "lastKnownUrl": "https://github.com/Qintsg/dsh-safe-delete"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

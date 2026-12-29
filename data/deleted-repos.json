@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:03:53.130Z",
+  "generated_at": "2026-12-29T23:41:19.352Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -45,6 +45,15 @@
       "lastStars": 3,
       "lastPush": "2026-08-16",
       "lastKnownUrl": "https://github.com/Agents365-ai/dsh-vision-plugin"
+    },
+    {
+      "repo": "aishaa2345/2caudio-breeze-2",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 497,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/aishaa2345/2caudio-breeze-2"
     },
     {
       "repo": "alexchenzl/dsh-plugin-directory",
@@ -218,6 +227,15 @@
       "lastKnownUrl": "https://github.com/bkMoon1024/dsh-ci-cd-bot"
     },
     {
+      "repo": "bonganichavez19/plugin-alliance-vertigo-vsm-3",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 492,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/bonganichavez19/plugin-alliance-vertigo-vsm-3"
+    },
+    {
       "repo": "BotHarness/DeepSeekBot",
       "seen": 2,
       "firstDetectedAt": "2026-11-29T08:50:11.526Z",
@@ -297,6 +315,15 @@
       "lastStars": 24,
       "lastPush": "2026-10-17",
       "lastKnownUrl": "https://github.com/cloveric/tarocub"
+    },
+    {
+      "repo": "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 506,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro"
     },
     {
       "repo": "corrinehu/dsh-workbuddy-connect",
@@ -1001,6 +1028,15 @@
       "lastKnownUrl": "https://github.com/LingyeSoul/dsh-tavern"
     },
     {
+      "repo": "liromanov2002/agent-e",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 496,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/liromanov2002/agent-e"
+    },
+    {
       "repo": "liuyun847/dsh-client-ui-peak-valley",
       "seen": 2,
       "firstDetectedAt": "2026-12-07T08:14:18.777Z",
@@ -1035,6 +1071,15 @@
       "lastStars": 0,
       "lastPush": "2026-08-21",
       "lastKnownUrl": "https://github.com/lonelymoon87/dsh-vscode"
+    },
+    {
+      "repo": "lori-luo137/plugin-alliance-maag-eq4",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.112Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.340Z",
+      "lastStars": 493,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/lori-luo137/plugin-alliance-maag-eq4"
     },
     {
       "repo": "luoyu-xingu/dsh-background",
@@ -1118,6 +1163,24 @@
       "lastKnownUrl": "https://github.com/mianyoubiaoqing/MistyMoon-DSH"
     },
     {
+      "repo": "micha3l8/agent-os",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 492,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/micha3l8/agent-os"
+    },
+    {
+      "repo": "mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 493,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099"
+    },
+    {
       "repo": "MoneShadow/DeepSeek-Harness-linux-",
       "seen": 2,
       "firstDetectedAt": "2026-09-24T10:05:43.608Z",
@@ -1179,6 +1242,15 @@
       "lastStars": 0,
       "lastPush": "",
       "lastKnownUrl": "https://github.com/ohtokaah-sys/dsh-plugins"
+    },
+    {
+      "repo": "omkartei98/fabfilter-pro-ds",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 491,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/omkartei98/fabfilter-pro-ds"
     },
     {
       "repo": "onehumanbeing/esp32-iphone-agent",
@@ -1892,24 +1964,6 @@
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
     },
     {
-      "repo": "aishaa2345/2caudio-breeze-2",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 497,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/aishaa2345/2caudio-breeze-2"
-    },
-    {
-      "repo": "bonganichavez19/plugin-alliance-vertigo-vsm-3",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 492,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/bonganichavez19/plugin-alliance-vertigo-vsm-3"
-    },
-    {
       "repo": "ccch1mneyyy/dsh-Go",
       "seen": 1,
       "firstDetectedAt": "2026-12-23T17:19:56.315Z",
@@ -1953,15 +2007,6 @@
       "lastStars": 17,
       "lastPush": "2026-08-16",
       "lastKnownUrl": "https://github.com/chokwinlee/deepseek-harness-desktop"
-    },
-    {
-      "repo": "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 506,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro"
     },
     {
       "repo": "DSH-EAC/DSH-Desktop-EAC",
@@ -2063,49 +2108,13 @@
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
     },
     {
-      "repo": "liromanov2002/agent-e",
+      "repo": "Mervesaputra/plugin-alliance-ampeg-svt-vr",
       "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 496,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/liromanov2002/agent-e"
-    },
-    {
-      "repo": "lori-luo137/plugin-alliance-maag-eq4",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.112Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.112Z",
-      "lastStars": 493,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/lori-luo137/plugin-alliance-maag-eq4"
-    },
-    {
-      "repo": "micha3l8/agent-os",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 492,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/micha3l8/agent-os"
-    },
-    {
-      "repo": "mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 493,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099"
-    },
-    {
-      "repo": "omkartei98/fabfilter-pro-ds",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
-      "lastStars": 491,
-      "lastPush": "2026-12-28",
-      "lastKnownUrl": "https://github.com/omkartei98/fabfilter-pro-ds"
+      "firstDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastStars": 508,
+      "lastPush": "2026-12-29",
+      "lastKnownUrl": "https://github.com/Mervesaputra/plugin-alliance-ampeg-svt-vr"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

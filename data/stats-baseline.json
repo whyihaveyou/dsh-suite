@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T09:38:46.682Z",
+ "ts": "2026-12-29T18:03:53.272Z",
  "ids": [
   "100x-engineer-skill",
   "2caudio-breeze-2",
@@ -234,6 +234,7 @@
   "deepagents-mini-harness",
   "deepddw",
   "deepdeck",
+  "deepfall",
   "deepjit",
   "deepsec",
   "deepseek-account",
@@ -1172,6 +1173,7 @@
   "dsh-genui",
   "dsh-genui-lhuans",
   "dsh-geo",
+  "dsh-get-it-for-free",
   "dsh-git",
   "dsh-git-bash",
   "dsh-git-branch-switcher",
@@ -2663,6 +2665,7 @@
   "dsh-turn-navigator-xiaoso456",
   "dsh-turn-rewind",
   "dsh-turn-watchdog",
+  "dsh-tweakeroo",
   "dsh-ui",
   "dsh-ui-appearance",
   "dsh-ui-auth",
@@ -3290,6 +3293,7 @@
   "new-term-radar",
   "news-agent",
   "next-ai-draw-io",
+  "nicetool",
   "nightwhale",
   "nixkits",
   "noatmark-dsh-plugin",

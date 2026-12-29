@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:38:46.558Z",
+  "generated_at": "2026-12-29T18:03:53.130Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -711,6 +711,15 @@
       "lastStars": 2,
       "lastPush": "2026-08-14",
       "lastKnownUrl": "https://github.com/Heyflyingpig/long-draft-input"
+    },
+    {
+      "repo": "huahai0202/dsh-better-archive",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T09:38:46.547Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.112Z",
+      "lastStars": 7,
+      "lastPush": "2026-11-19",
+      "lastKnownUrl": "https://github.com/huahai0202/dsh-better-archive"
     },
     {
       "repo": "huaizhuanghub/dsh-persona-dafeiyu",
@@ -1883,6 +1892,24 @@
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
     },
     {
+      "repo": "aishaa2345/2caudio-breeze-2",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 497,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/aishaa2345/2caudio-breeze-2"
+    },
+    {
+      "repo": "bonganichavez19/plugin-alliance-vertigo-vsm-3",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 492,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/bonganichavez19/plugin-alliance-vertigo-vsm-3"
+    },
+    {
       "repo": "ccch1mneyyy/dsh-Go",
       "seen": 1,
       "firstDetectedAt": "2026-12-23T17:19:56.315Z",
@@ -1926,6 +1953,15 @@
       "lastStars": 17,
       "lastPush": "2026-08-16",
       "lastKnownUrl": "https://github.com/chokwinlee/deepseek-harness-desktop"
+    },
+    {
+      "repo": "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 506,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro"
     },
     {
       "repo": "DSH-EAC/DSH-Desktop-EAC",
@@ -2018,15 +2054,6 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "huahai0202/dsh-better-archive",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T09:38:46.547Z",
-      "lastDetectedAt": "2026-12-29T09:38:46.547Z",
-      "lastStars": 7,
-      "lastPush": "2026-11-19",
-      "lastKnownUrl": "https://github.com/huahai0202/dsh-better-archive"
-    },
-    {
       "repo": "kuailexiaozixin/fasthtml-desktop",
       "seen": 1,
       "firstDetectedAt": "2026-12-22T01:27:49.192Z",
@@ -2034,6 +2061,51 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
+    },
+    {
+      "repo": "liromanov2002/agent-e",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 496,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/liromanov2002/agent-e"
+    },
+    {
+      "repo": "lori-luo137/plugin-alliance-maag-eq4",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.112Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.112Z",
+      "lastStars": 493,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/lori-luo137/plugin-alliance-maag-eq4"
+    },
+    {
+      "repo": "micha3l8/agent-os",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 492,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/micha3l8/agent-os"
+    },
+    {
+      "repo": "mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 493,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099"
+    },
+    {
+      "repo": "omkartei98/fabfilter-pro-ds",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastDetectedAt": "2026-12-29T18:03:53.113Z",
+      "lastStars": 491,
+      "lastPush": "2026-12-28",
+      "lastKnownUrl": "https://github.com/omkartei98/fabfilter-pro-ds"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

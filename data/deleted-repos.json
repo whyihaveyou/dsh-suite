@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:57:03.474Z",
+  "generated_at": "2026-12-29T09:38:46.558Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -2016,6 +2016,15 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "huahai0202/dsh-better-archive",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-29T09:38:46.547Z",
+      "lastDetectedAt": "2026-12-29T09:38:46.547Z",
+      "lastStars": 7,
+      "lastPush": "2026-11-19",
+      "lastKnownUrl": "https://github.com/huahai0202/dsh-better-archive"
     },
     {
       "repo": "kuailexiaozixin/fasthtml-desktop",

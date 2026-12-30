@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:41:19.352Z",
+  "generated_at": "2026-12-30T06:29:57.764Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1154,6 +1154,15 @@
       "lastKnownUrl": "https://github.com/Meredith2328/dsh-sticky-note"
     },
     {
+      "repo": "Mervesaputra/plugin-alliance-ampeg-svt-vr",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-29T23:41:19.341Z",
+      "lastDetectedAt": "2026-12-30T06:29:57.521Z",
+      "lastStars": 508,
+      "lastPush": "2026-12-29",
+      "lastKnownUrl": "https://github.com/Mervesaputra/plugin-alliance-ampeg-svt-vr"
+    },
+    {
       "repo": "mianyoubiaoqing/MistyMoon-DSH",
       "seen": 2,
       "firstDetectedAt": "2026-08-23T16:45:02.581Z",
@@ -2106,15 +2115,6 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
-    },
-    {
-      "repo": "Mervesaputra/plugin-alliance-ampeg-svt-vr",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-29T23:41:19.341Z",
-      "lastDetectedAt": "2026-12-29T23:41:19.341Z",
-      "lastStars": 508,
-      "lastPush": "2026-12-29",
-      "lastKnownUrl": "https://github.com/Mervesaputra/plugin-alliance-ampeg-svt-vr"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

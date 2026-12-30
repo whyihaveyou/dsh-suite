@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:12:44.584Z",
+  "generated_at": "2026-12-30T21:26:45.577Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -27,6 +27,15 @@
       "lastStars": 0,
       "lastPush": "2026-08-21",
       "lastKnownUrl": "https://github.com/2436238575/dsh-turn-diff"
+    },
+    {
+      "repo": "abigaildigital01/fabfilter-pro-ds",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-30T15:12:44.567Z",
+      "lastDetectedAt": "2026-12-30T21:26:45.564Z",
+      "lastStars": 708,
+      "lastPush": "2026-12-29",
+      "lastKnownUrl": "https://github.com/abigaildigital01/fabfilter-pro-ds"
     },
     {
       "repo": "adamkhalile/luau-docs-oracle",
@@ -1433,6 +1442,15 @@
       "lastKnownUrl": "https://github.com/Roy-oss1/dsh-lark"
     },
     {
+      "repo": "Santoshs2000/reason-studios-reason-13-intro",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-30T15:12:44.567Z",
+      "lastDetectedAt": "2026-12-30T21:26:45.564Z",
+      "lastStars": 474,
+      "lastPush": "2026-12-29",
+      "lastKnownUrl": "https://github.com/Santoshs2000/reason-studios-reason-13-intro"
+    },
+    {
       "repo": "Sdongmaker/vpshub",
       "seen": 2,
       "firstDetectedAt": "2026-10-15T07:31:32.782Z",
@@ -1775,6 +1793,15 @@
       "lastKnownUrl": "https://github.com/WTStarMark/QAQ"
     },
     {
+      "repo": "XanthanL/dsh-plugin-uisfx",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-30T15:12:44.566Z",
+      "lastDetectedAt": "2026-12-30T21:26:45.563Z",
+      "lastStars": 6,
+      "lastPush": "2026-08-29",
+      "lastKnownUrl": "https://github.com/XanthanL/dsh-plugin-uisfx"
+    },
+    {
       "repo": "XiLuovo/dsh-session-timeline",
       "seen": 2,
       "firstDetectedAt": "2026-12-11T20:56:07.268Z",
@@ -1973,15 +2000,6 @@
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
     },
     {
-      "repo": "abigaildigital01/fabfilter-pro-ds",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-30T15:12:44.567Z",
-      "lastDetectedAt": "2026-12-30T15:12:44.567Z",
-      "lastStars": 708,
-      "lastPush": "2026-12-29",
-      "lastKnownUrl": "https://github.com/abigaildigital01/fabfilter-pro-ds"
-    },
-    {
       "repo": "ccch1mneyyy/dsh-Go",
       "seen": 1,
       "firstDetectedAt": "2026-12-23T17:19:56.315Z",
@@ -2124,24 +2142,6 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
-    },
-    {
-      "repo": "Santoshs2000/reason-studios-reason-13-intro",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-30T15:12:44.567Z",
-      "lastDetectedAt": "2026-12-30T15:12:44.567Z",
-      "lastStars": 474,
-      "lastPush": "2026-12-29",
-      "lastKnownUrl": "https://github.com/Santoshs2000/reason-studios-reason-13-intro"
-    },
-    {
-      "repo": "XanthanL/dsh-plugin-uisfx",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-30T15:12:44.566Z",
-      "lastDetectedAt": "2026-12-30T15:12:44.567Z",
-      "lastStars": 6,
-      "lastPush": "2026-08-29",
-      "lastKnownUrl": "https://github.com/XanthanL/dsh-plugin-uisfx"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

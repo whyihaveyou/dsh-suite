@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:26:45.577Z",
+  "generated_at": "2026-12-31T10:58:11.990Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -2000,6 +2000,15 @@
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
     },
     {
+      "repo": "Bernardxu123/dsh-mobile-gate",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-31T10:58:11.971Z",
+      "lastDetectedAt": "2026-12-31T10:58:11.971Z",
+      "lastStars": 6,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/Bernardxu123/dsh-mobile-gate"
+    },
+    {
       "repo": "ccch1mneyyy/dsh-Go",
       "seen": 1,
       "firstDetectedAt": "2026-12-23T17:19:56.315Z",
@@ -2133,6 +2142,15 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
+    },
+    {
+      "repo": "KongFangXun/sofagent",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-31T10:58:11.971Z",
+      "lastDetectedAt": "2026-12-31T10:58:11.971Z",
+      "lastStars": 0,
+      "lastPush": "2026-12-30",
+      "lastKnownUrl": "https://github.com/KongFangXun/sofagent"
     },
     {
       "repo": "kuailexiaozixin/fasthtml-desktop",

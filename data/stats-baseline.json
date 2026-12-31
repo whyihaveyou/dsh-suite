@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T10:58:12.119Z",
+ "ts": "2026-12-31T18:48:15.477Z",
  "ids": [
   "100x-engineer-skill",
   "2caudio-breeze-2",
@@ -157,6 +157,7 @@
   "caushell",
   "cc-notify-hooks",
   "cc-safety-net",
+  "ccl-skills",
   "ccteam",
   "cetus",
   "cetus-william-jin-cmu",
@@ -2055,6 +2056,7 @@
   "dsh-plugs",
   "dsh-pocket",
   "dsh-pojia",
+  "dsh-pojia-joranemla",
   "dsh-policy-drift-proof",
   "dsh-polling",
   "dsh-polyglot",
@@ -3042,6 +3044,7 @@
   "esp32-iphone-agent",
   "everme",
   "everos",
+  "everyinfra-agent-plugins",
   "everything-kiro",
   "evo-memory",
   "evoflux",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:58:11.990Z",
+  "generated_at": "2026-12-31T18:48:15.355Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -180,6 +180,15 @@
       "lastStars": 0,
       "lastPush": "2026-09-05",
       "lastKnownUrl": "https://github.com/becomeless/dsh-desktop-launcher"
+    },
+    {
+      "repo": "Bernardxu123/dsh-mobile-gate",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-31T10:58:11.971Z",
+      "lastDetectedAt": "2026-12-31T18:48:15.342Z",
+      "lastStars": 6,
+      "lastPush": "2026-08-14",
+      "lastKnownUrl": "https://github.com/Bernardxu123/dsh-mobile-gate"
     },
     {
       "repo": "bibibala/dsh-git-guard",
@@ -972,6 +981,15 @@
       "lastStars": 1,
       "lastPush": "2026-08-16",
       "lastKnownUrl": "https://github.com/kingsunb/dsh-model-plus"
+    },
+    {
+      "repo": "KongFangXun/sofagent",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-31T10:58:11.971Z",
+      "lastDetectedAt": "2026-12-31T18:48:15.342Z",
+      "lastStars": 0,
+      "lastPush": "2026-12-30",
+      "lastKnownUrl": "https://github.com/KongFangXun/sofagent"
     },
     {
       "repo": "Kr-ATG/dsh-webui",
@@ -2000,15 +2018,6 @@
       "lastKnownUrl": "https://github.com/zoumutou/dsh-cost-balance"
     },
     {
-      "repo": "Bernardxu123/dsh-mobile-gate",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-31T10:58:11.971Z",
-      "lastDetectedAt": "2026-12-31T10:58:11.971Z",
-      "lastStars": 6,
-      "lastPush": "2026-08-14",
-      "lastKnownUrl": "https://github.com/Bernardxu123/dsh-mobile-gate"
-    },
-    {
       "repo": "ccch1mneyyy/dsh-Go",
       "seen": 1,
       "firstDetectedAt": "2026-12-23T17:19:56.315Z",
@@ -2144,15 +2153,6 @@
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
     },
     {
-      "repo": "KongFangXun/sofagent",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-31T10:58:11.971Z",
-      "lastDetectedAt": "2026-12-31T10:58:11.971Z",
-      "lastStars": 0,
-      "lastPush": "2026-12-30",
-      "lastKnownUrl": "https://github.com/KongFangXun/sofagent"
-    },
-    {
       "repo": "kuailexiaozixin/fasthtml-desktop",
       "seen": 1,
       "firstDetectedAt": "2026-12-22T01:27:49.192Z",
@@ -2160,6 +2160,15 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
+    },
+    {
+      "repo": "my-dsh-plugin/thinking-level-override",
+      "seen": 1,
+      "firstDetectedAt": "2026-12-31T18:48:15.341Z",
+      "lastDetectedAt": "2026-12-31T18:48:15.342Z",
+      "lastStars": 2,
+      "lastPush": "2026-09-15",
+      "lastKnownUrl": "https://github.com/my-dsh-plugin/thinking-level-override"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

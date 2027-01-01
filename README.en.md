@@ -1219,7 +1219,7 @@ npm create dsh-plugin@latest my-plugin
 | [dsh-arknights-theme](https://github.com/Theflowyears/dsh-arknights-theme) | 56 | 🟢 ok | Arknights theme pack for the DeepSeek Harness Web GUI: wallpapers with saturation-driven edge blur, an acrylic sidebar, and a one… |
 | [ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) | 14 | 🔴 broken (failed once, retried — install blocked by pnpm build-script policy (allowBuilds) — plugin likely OK, CI policy blocks git prepare scripts) | 69 Markdown themes + 15 slide layouts for ColaMD/DSH — export Markdown to HTML, A4 PDF, 16:9 slides, DOCX and PPTX. |
 | [dsh-cyberegg](https://github.com/1015677515/dsh-cyberegg) | 63 | 🟢 ok | Cyber Egg（赛博鸡蛋查询）— 一个面板看完全部白嫖积分与每日签到。只做查询 + 手动签到：无登录界面、不保存凭据、不自动签到 |
-| [dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 80 | 🟢 ok | DSH Explore brings standout AI projects from across the web into DeepSeek Harness. Find inspiration in chat, explore the original… |
+| [dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 80 | 🟢 ok | DSH Explore by Beacon AI Labs brings the dshapp.ai gallery of AI games, 3D scenes and interactive charts to the Explore sidebar. |
 | [dsh-firmware](https://github.com/JingYu-er/dsh-firmware) | 63 | 🟢 ok | DSH 插件：面向多芯片的固件开发全流程工具（当前支持 STM32）——环境探测、.ioc 配置、工程生成、编译、烧录、调试与实时观测 | DSH plugin: an end-to-end firmware development toolkit for… |
 | [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) | 57 | 🟢 ok | 在聊天框里一句话生成整套 DSH 配色：12 套内置主题 + 12 套风格预设 + 自定义编辑器（取色 / AI 生成），纯本地 token 注入，界面支持 8 种语言 |
 | [wildcrane](https://github.com/wildcrane-ai/wildcrane) | 53 | ⚪ unknown | Build your own Personal AI Studio in ~50 lines of STUDIO.md — review visual Previews, refine in chat, and run tasks with your loc… |

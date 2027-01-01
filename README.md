@@ -1219,7 +1219,7 @@ npm create dsh-plugin@latest my-plugin
 | [dsh-arknights-theme](https://github.com/Theflowyears/dsh-arknights-theme) | 56 | 🟢 ok | untranslated |
 | [ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) | 14 | 🔴 broken (failed once, retried — install blocked by pnpm build-script policy (allowBuilds) — plugin likely OK, CI policy blocks git prepare scripts) | untranslated |
 | [dsh-cyberegg](https://github.com/1015677515/dsh-cyberegg) | 63 | 🟢 ok | untranslated |
-| [dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 80 | 🟢 ok | untranslated |
+| [dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 80 | 🟢 ok | DSH Explore 是 Beacon AI Labs 的 AI 作品库。在 dshapp.ai 试玩 AI 游戏、3D 场景和互动图表，或安装 @beacon-ai-labs/dsh-explore 在「探索」侧栏搜索作品。 |
 | [dsh-firmware](https://github.com/JingYu-er/dsh-firmware) | 63 | 🟢 ok | untranslated |
 | [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) | 57 | 🟢 ok | untranslated |
 | [wildcrane](https://github.com/wildcrane-ai/wildcrane) | 53 | ⚪ unknown | untranslated |

@@ -84675,13 +84675,13 @@
     {
       "id": "dsh-explore",
       "name": "dsh-explore",
-      "npm": null,
+      "npm": "@beacon-ai-labs/dsh-explore",
       "repo": "beacon-ai-labs/dsh-explore",
       "url": "https://github.com/beacon-ai-labs/dsh-explore",
       "category": "ui",
       "description": {
-        "en": "DSH Explore brings standout AI projects from across the web into DeepSeek Harness. Find inspiration in chat, explore the originals, and tur…",
-        "zh": "untranslated"
+        "en": "DSH Explore by Beacon AI Labs brings the dshapp.ai gallery of AI games, 3D scenes and interactive charts to the Explore sidebar.",
+        "zh": "DSH Explore 是 Beacon AI Labs 的 AI 作品库。在 dshapp.ai 试玩 AI 游戏、3D 场景和互动图表，或安装 @beacon-ai-labs/dsh-explore 在「探索」侧栏搜索作品。"
       },
       "author": "beacon-ai-labs",
       "stars": 80,
@@ -84699,7 +84699,7 @@
         "lastVerified": "2026-12-30",
         "note": ""
       },
-      "install": "",
+      "install": "dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact",
       "featured": false,
       "isOfficialBeta": false,
       "language": "unknown",

@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T17:27:36.167Z",
+ "ts": "2027-01-01T23:40:36.922Z",
  "ids": [
   "100x-engineer-skill",
   "2caudio-breeze-2",
@@ -116,6 +116,7 @@
   "awesome-dsh-plugins-white0dew",
   "awesome-gaussian-skills",
   "awesome-gpt-image-2",
+  "awesome-requirements-writer",
   "awesome-security-agent-harnesses",
   "ax-feishu-bridge",
   "axern",
@@ -642,6 +643,7 @@
   "dsh-blue-whale",
   "dsh-blue-whale-maid",
   "dsh-board",
+  "dsh-body",
   "dsh-book2skill",
   "dsh-bookmarks",
   "dsh-boot-animation",

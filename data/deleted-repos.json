@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:48:15.355Z",
+  "generated_at": "2027-01-01T00:38:03.173Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -1244,6 +1244,15 @@
       "lastKnownUrl": "https://github.com/Muelsysel/DeepSeek-Harness-Desktop"
     },
     {
+      "repo": "my-dsh-plugin/thinking-level-override",
+      "seen": 2,
+      "firstDetectedAt": "2026-12-31T18:48:15.341Z",
+      "lastDetectedAt": "2027-01-01T00:38:03.027Z",
+      "lastStars": 2,
+      "lastPush": "2026-09-15",
+      "lastKnownUrl": "https://github.com/my-dsh-plugin/thinking-level-override"
+    },
+    {
       "repo": "Nexus-Aethra/DSH-plugin-switch",
       "seen": 2,
       "firstDetectedAt": "2026-08-22T18:50:18.506Z",
@@ -2160,15 +2169,6 @@
       "lastStars": 0,
       "lastPush": "2026-12-15",
       "lastKnownUrl": "https://github.com/kuailexiaozixin/fasthtml-desktop"
-    },
-    {
-      "repo": "my-dsh-plugin/thinking-level-override",
-      "seen": 1,
-      "firstDetectedAt": "2026-12-31T18:48:15.341Z",
-      "lastDetectedAt": "2026-12-31T18:48:15.342Z",
-      "lastStars": 2,
-      "lastPush": "2026-09-15",
-      "lastKnownUrl": "https://github.com/my-dsh-plugin/thinking-level-override"
     },
     {
       "repo": "zouyuxuan122/dsh-our-free-model",

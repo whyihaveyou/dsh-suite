@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T23:40:36.922Z",
+ "ts": "2027-01-02T06:17:47.954Z",
  "ids": [
   "100x-engineer-skill",
   "2caudio-breeze-2",
@@ -141,6 +141,7 @@
   "bloomtutor",
   "blue",
   "blue-whale-harness",
+  "blueprint",
   "boxz-office",
   "brewreel",
   "brooks-lint",
@@ -1974,6 +1975,7 @@
   "dsh-plugin-scaffold",
   "dsh-plugin-session-delete",
   "dsh-plugin-session-import",
+  "dsh-plugin-shenkongdu",
   "dsh-plugin-shiori-role",
   "dsh-plugin-shop",
   "dsh-plugin-shop-accounts",

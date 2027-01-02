@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:52:54.746Z",
+  "generated_at": "2027-01-02T19:30:21.576Z",
   "repos": [
     {
       "repo": "0sour/dsh-plugins",
@@ -711,6 +711,15 @@
       "lastStars": 2,
       "lastPush": "2026-08-17",
       "lastKnownUrl": "https://github.com/Han-Yao94/dsh-filelens"
+    },
+    {
+      "repo": "Haozisa/dsh-body",
+      "seen": 2,
+      "firstDetectedAt": "2027-01-02T13:52:54.735Z",
+      "lastDetectedAt": "2027-01-02T19:30:21.559Z",
+      "lastStars": 54,
+      "lastPush": "2026-12-31",
+      "lastKnownUrl": "https://github.com/Haozisa/dsh-body"
     },
     {
       "repo": "hawkongz/doubao-vision-dsh",
@@ -2160,15 +2169,6 @@
       "lastStars": 40,
       "lastPush": "2026-10-05",
       "lastKnownUrl": "https://github.com/Ebony-Vinyl/EAC-skin-loader"
-    },
-    {
-      "repo": "Haozisa/dsh-body",
-      "seen": 1,
-      "firstDetectedAt": "2027-01-02T13:52:54.735Z",
-      "lastDetectedAt": "2027-01-02T13:52:54.736Z",
-      "lastStars": 54,
-      "lastPush": "2026-12-31",
-      "lastKnownUrl": "https://github.com/Haozisa/dsh-body"
     },
     {
       "repo": "kuailexiaozixin/fasthtml-desktop",
